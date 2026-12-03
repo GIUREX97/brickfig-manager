@@ -1,5 +1,41 @@
 [
   {
+    "id": "g5vqi42",
+    "codice": "cas147",
+    "codiceBrickLink": "cas147",
+    "nome": "Scale Mail - Red with Blue Arms, Black Legs with Red Hips, Black Chin-Guard",
+    "categoria": "Castle > Crusaders & Lion Knights",
+    "categoriaMacro": "Castle",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas147.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cas147.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/cas147.png"
+      }
+    ],
+    "prezzoAvgUsato": 4.39,
+    "prezzoVendita": 4.19,
+    "variante": "Cas147 ? cas147",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 9.16,
+      "soldUsed": 4.39,
+      "currentNew": 43.69,
+      "currentUsed": 5.52,
+      "listinoUsato": 4.39
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1796284650434,
+    "created": 1796284650434
+  },
+  {
     "id": "uyzwqe1",
     "codice": "cas034",
     "codiceBrickLink": "cas034",
