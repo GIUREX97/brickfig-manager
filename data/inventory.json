@@ -1,5 +1,41 @@
 [
   {
+    "id": "uyzwqe1",
+    "codice": "cas034",
+    "codiceBrickLink": "cas034",
+    "nome": "Knights' Kingdom - Princess Storm, Female Knight",
+    "categoria": "Castle > Knights' Kingdom",
+    "categoriaMacro": "Castle",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas034.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cas034.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/cas034.png"
+      }
+    ],
+    "prezzoAvgUsato": 11.65,
+    "prezzoVendita": 9.99,
+    "variante": "Cas034 ? cas034",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 21.81,
+      "soldUsed": 11.65,
+      "currentNew": 47.22,
+      "currentUsed": 13.09,
+      "listinoUsato": 11.65
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1796284524310,
+    "created": 1796284524310
+  },
+  {
     "id": "tnpnocx",
     "codice": "tricera05",
     "codiceBrickLink": "tricera05",
