@@ -804,33 +804,19 @@
     "nome": "Black Falcon - Black Legs, Black Neck-Protector, Shield Bottom Round (Vintage)",
     "categoria": "Castle > Black Falcons",
     "categoriaMacro": "Castle",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/cas101a.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cas101a.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/cas101a.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 5.06,
-    "prezzoVendita": 4.69,
+    "prezzoVendita": 4.49,
     "variante": "Cas101a ? cas101a",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 8.5,
-      "soldUsed": 5.06,
-      "currentNew": 69.57,
-      "currentUsed": 5.81,
-      "listinoUsato": 5.06
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608525306,
+    "updated": 1796284576828,
     "created": 1789304481192
   },
   {
