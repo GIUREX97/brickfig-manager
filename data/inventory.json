@@ -892,33 +892,19 @@
     "nome": "Scale Mail - Red with Blue Arms, Blue Legs with Black Hips, Dark Gray Chin-Guard, Quiver",
     "categoria": "Castle > Black Knights",
     "categoriaMacro": "Castle",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/cas151a.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cas151a.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/cas151a.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 5.12,
-    "prezzoVendita": 5.19,
+    "prezzoVendita": 4.49,
     "variante": "Cas151a ? cas151a",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": null,
-      "soldUsed": 5.12,
-      "currentNew": 77.14,
-      "currentUsed": 6.55,
-      "listinoUsato": 5.12
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608528026,
+    "updated": 1796284686574,
     "created": 1789304524613
   },
   {
