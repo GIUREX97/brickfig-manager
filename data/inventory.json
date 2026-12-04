@@ -128,9 +128,9 @@
     ],
     "prezzoAvgUsato": 2.73,
     "prezzoVendita": 2.69,
-    "variante": "(Not Applicable)",
+    "variante": "Light Bluish Gray",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "86",
     "prezziDettaglio": {
       "soldNew": 4.53,
       "soldUsed": 2.73,
@@ -140,7 +140,7 @@
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1796412274039,
+    "updated": 1796412308937,
     "created": 1796412274039
   },
   {
