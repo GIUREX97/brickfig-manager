@@ -1,5 +1,41 @@
 [
   {
+    "id": "9ibu8sv",
+    "codice": "colhp12",
+    "codiceBrickLink": "colhp12",
+    "nome": "Cedric Diggory, Harry Potter, Series 1 (Minifigure Only without Stand and Accessories)",
+    "categoria": "Collectible Minifigures > Harry Potter > Harry Potter Series 1",
+    "categoriaMacro": "Collezionabili",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/colhp12.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/colhp12.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/colhp12.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.47,
+    "prezzoVendita": 1.99,
+    "variante": "Colhp12 ? colhp12",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.38,
+      "soldUsed": 2.47,
+      "currentNew": 6.09,
+      "currentUsed": 3.02,
+      "listinoUsato": 2.47
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1796405481101,
+    "created": 1796405481101
+  },
+  {
     "id": "8mjkw16",
     "codice": "colhp20",
     "codiceBrickLink": "colhp20",
