@@ -1,5 +1,41 @@
 [
   {
+    "id": "7ai25ns",
+    "codice": "colshr-03",
+    "codiceBrickLink": "colshr03",
+    "nome": "Gingy, Shrek (Minifigure Only without Stand and Accessories)",
+    "categoria": "Collectible Minifigures > Shrek",
+    "categoriaMacro": "Collezionabili",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/colshr03.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/colshr03.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/colshr03.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.6,
+    "prezzoVendita": 4.49,
+    "variante": "Colshr-03 ? colshr03",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 5.15,
+      "soldUsed": 2.6,
+      "currentNew": 5.89,
+      "currentUsed": 4.57,
+      "listinoUsato": 2.6
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1796401561823,
+    "created": 1796401561823
+  },
+  {
     "id": "qdir28j",
     "codice": "col116",
     "codiceBrickLink": "col116",
