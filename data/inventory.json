@@ -1049,20 +1049,14 @@
     "fotoExtra": [],
     "fotoVarianti": [],
     "prezzoAvgUsato": 6.03,
-    "prezzoVendita": 6.19,
+    "prezzoVendita": 5.99,
     "variante": "Col09-7 ? col09-7",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 12.37,
-      "soldUsed": 6.03,
-      "currentNew": 15.13,
-      "currentUsed": 7.8,
-      "listinoUsato": 6.03
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608537061,
+    "updated": 1796371146841,
     "created": 1789304722246
   },
   {
