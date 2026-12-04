@@ -1416,33 +1416,19 @@
     "nome": "Mr. Burns, The Simpsons, Series 1 (Minifigure Only without Stand and Accessories)",
     "categoria": "Collectible Minifigures > The Simpsons > The Simpsons Series 1",
     "categoriaMacro": "Collezionabili",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/sim022.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/sim022.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/sim022.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 13.79,
-    "prezzoVendita": 12.09,
+    "prezzoVendita": 12.99,
     "variante": "Sim022 ? sim022",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 20.17,
-      "soldUsed": 13.79,
-      "currentNew": 33.03,
-      "currentUsed": 15.35,
-      "listinoUsato": 13.79
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608559932,
+    "updated": 1796371616178,
     "created": 1789333778057
   },
   {
