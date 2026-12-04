@@ -6,39 +6,19 @@
     "nome": "Electric Power Functions Receiver Unit with Dark Bluish Gray Bottom",
     "categoria": "Electric",
     "categoriaMacro": "Electric",
-    "tipo": "Parte Sfusa",
     "tipoCode": "P",
     "foto": "https://img.bricklink.com/ItemImage/PN/86/58123c01.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "(Not Applicable)",
-        "thumb": "https://img.bricklink.com/ItemImage/PT/0/58123c01.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/PN/86/58123c01.png"
-      },
-      {
-        "colorId": "86",
-        "colorName": "Light Bluish Gray",
-        "thumb": "https://img.bricklink.com/ItemImage/PT/86/58123c01.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/PN/86/58123c01.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 7.54,
     "prezzoVendita": 7.49,
     "variante": "Light Bluish Gray",
     "note": "",
     "coloreId": "86",
-    "prezziDettaglio": {
-      "soldNew": 13.34,
-      "soldUsed": 7.54,
-      "currentNew": 20.87,
-      "currentUsed": 10.42,
-      "listinoUsato": 7.54
-    },
-    "qta": 1,
+    "prezziDettaglio": null,
+    "qta": 2,
     "stato": "Disponibile",
-    "updated": 1796401751571,
+    "updated": 1796401759364,
     "created": 1796401747784
   },
   {
