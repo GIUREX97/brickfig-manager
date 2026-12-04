@@ -1,5 +1,77 @@
 [
   {
+    "id": "69z8l3r",
+    "codice": "30274",
+    "codiceBrickLink": "30274",
+    "nome": "Brick, Modified 2 x 3 x 3 with Cutout and Lion Head - 6 Hollow Studs",
+    "categoria": "Brick, Modified",
+    "categoriaMacro": "Brick, Modified",
+    "tipo": "Parte Sfusa",
+    "tipoCode": "P",
+    "foto": "https://img.bricklink.com/ItemImage/PN/150/30274.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "(Not Applicable)",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/0/30274.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/150/30274.png"
+      },
+      {
+        "colorId": "10",
+        "colorName": "Dark Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/10/30274.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/10/30274.png"
+      },
+      {
+        "colorId": "86",
+        "colorName": "Light Bluish Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/86/30274.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/86/30274.png"
+      },
+      {
+        "colorId": "9",
+        "colorName": "Light Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/9/30274.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/9/30274.png"
+      },
+      {
+        "colorId": "150",
+        "colorName": "Medium Nougat",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/150/30274.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/150/30274.png"
+      },
+      {
+        "colorId": "2",
+        "colorName": "Tan",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/2/30274.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/2/30274.png"
+      },
+      {
+        "colorId": "85",
+        "colorName": "Dark Bluish Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/85/30274.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/85/30274.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.3,
+    "prezzoVendita": 2.59,
+    "variante": "(Not Applicable)",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 5.48,
+      "soldUsed": 2.3,
+      "currentNew": 7.72,
+      "currentUsed": 2.54,
+      "listinoUsato": 2.3
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1796412392269,
+    "created": 1796412392269
+  },
+  {
     "id": "4uzoboc",
     "codice": "18836pb02",
     "codiceBrickLink": "18836pb02",
