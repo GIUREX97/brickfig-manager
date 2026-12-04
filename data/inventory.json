@@ -1368,37 +1368,23 @@
   {
     "id": "rffftqr",
     "codice": "colhp-08",
-    "codiceBrickLink": "colhp08",
+    "codiceBrickLink": "colhp-08",
     "nome": "Dean Thomas, Harry Potter, Series 1 (Minifigure Only without Stand and Accessories)",
     "categoria": "Collectible Minifigures > Harry Potter > Harry Potter Series 1",
     "categoriaMacro": "Collezionabili",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/colhp08.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/colhp08.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/colhp08.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 1.89,
-    "prezzoVendita": 2.79,
+    "prezzoVendita": 1.49,
     "variante": "Colhp-08 ? colhp08",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 3.53,
-      "soldUsed": 1.89,
-      "currentNew": 5.17,
-      "currentUsed": 2.49,
-      "listinoUsato": 1.89
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608557199,
+    "updated": 1796371570336,
     "created": 1789333762220
   },
   {
