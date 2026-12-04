@@ -8,7 +8,7 @@
     "categoriaMacro": "Brick, Modified",
     "tipo": "Parte Sfusa",
     "tipoCode": "P",
-    "foto": "https://img.bricklink.com/ItemImage/PN/150/30274.png",
+    "foto": "https://img.bricklink.com/ItemImage/PN/2/30274.png",
     "fotoExtra": [],
     "fotoVarianti": [
       {
@@ -56,9 +56,9 @@
     ],
     "prezzoAvgUsato": 2.3,
     "prezzoVendita": 1.39,
-    "variante": "(Not Applicable)",
+    "variante": "Tan",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "2",
     "prezziDettaglio": {
       "soldNew": 5.48,
       "soldUsed": 2.3,
@@ -68,7 +68,7 @@
     },
     "qta": 5,
     "stato": "Disponibile",
-    "updated": 1796412428577,
+    "updated": 1796412430168,
     "created": 1796412428577
   },
   {
