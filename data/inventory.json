@@ -108,78 +108,6 @@
     "created": 1796371457757
   },
   {
-    "id": "g5vqi42",
-    "codice": "cas147",
-    "codiceBrickLink": "cas147",
-    "nome": "Scale Mail - Red with Blue Arms, Black Legs with Red Hips, Black Chin-Guard",
-    "categoria": "Castle > Crusaders & Lion Knights",
-    "categoriaMacro": "Castle",
-    "tipo": "Minifigure",
-    "tipoCode": "M",
-    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas147.png",
-    "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cas147.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/cas147.png"
-      }
-    ],
-    "prezzoAvgUsato": 4.39,
-    "prezzoVendita": 4.19,
-    "variante": "Cas147 ? cas147",
-    "note": "",
-    "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 9.16,
-      "soldUsed": 4.39,
-      "currentNew": 43.69,
-      "currentUsed": 5.52,
-      "listinoUsato": 4.39
-    },
-    "qta": 1,
-    "stato": "Venduto",
-    "updated": 1796304312513,
-    "created": 1796284650434
-  },
-  {
-    "id": "uyzwqe1",
-    "codice": "cas034",
-    "codiceBrickLink": "cas034",
-    "nome": "Knights' Kingdom - Princess Storm, Female Knight",
-    "categoria": "Castle > Knights' Kingdom",
-    "categoriaMacro": "Castle",
-    "tipo": "Minifigure",
-    "tipoCode": "M",
-    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas034.png",
-    "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cas034.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/cas034.png"
-      }
-    ],
-    "prezzoAvgUsato": 11.65,
-    "prezzoVendita": 9.99,
-    "variante": "Cas034 ? cas034",
-    "note": "",
-    "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 21.81,
-      "soldUsed": 11.65,
-      "currentNew": 47.22,
-      "currentUsed": 13.09,
-      "listinoUsato": 11.65
-    },
-    "qta": 1,
-    "stato": "Venduto",
-    "updated": 1796304285960,
-    "created": 1796284524310
-  },
-  {
     "id": "tnpnocx",
     "codice": "tricera05",
     "codiceBrickLink": "tricera05",
@@ -1072,28 +1000,6 @@
     "stato": "Venduto",
     "updated": 1796304325962,
     "created": 1789304536059
-  },
-  {
-    "id": "t6og5r3",
-    "codice": "cas344",
-    "codiceBrickLink": "cas344",
-    "nome": "Fantasy Era - Crown Knight Scale Mail with Chest Strap, Helmet with Broad Brim, Dual Sided Head, Dark Bluish Gray Legs, Quiver",
-    "categoria": "Castle > Castle (2007 Relaunch) {Fantasy Era}",
-    "categoriaMacro": "Castle",
-    "tipoCode": "M",
-    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas344.png",
-    "fotoExtra": [],
-    "fotoVarianti": [],
-    "prezzoAvgUsato": 7.65,
-    "prezzoVendita": 6.99,
-    "variante": "Cas344 ? cas344",
-    "note": "",
-    "coloreId": "0",
-    "prezziDettaglio": null,
-    "qta": 1,
-    "stato": "Venduto",
-    "updated": 1796304329940,
-    "created": 1789304542828
   },
   {
     "id": "6vkp9u4",
