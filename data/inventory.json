@@ -1088,33 +1088,19 @@
     "nome": "Alien Avenger, Series 9 (Complete Set with Stand and Accessories) : Set",
     "categoria": "Collectible Minifigures > Series 9 Minifigures > 2013",
     "categoriaMacro": "Collezionabili",
-    "tipo": "Set",
     "tipoCode": "S",
     "foto": "https://img.bricklink.com/ItemImage/SN/0/col09-11.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/ST/0/col09-11.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/SN/0/col09-11.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 4.38,
-    "prezzoVendita": 4.19,
+    "prezzoVendita": 3.99,
     "variante": "Col09-11 ? col09-11",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 6.99,
-      "soldUsed": 4.38,
-      "currentNew": 9.14,
-      "currentUsed": 5.08,
-      "listinoUsato": 4.38
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608538913,
+    "updated": 1796371276731,
     "created": 1789333566031
   },
   {
