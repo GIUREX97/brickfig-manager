@@ -30,21 +30,17 @@
         "image": "https://img.bricklink.com/ItemImage/PN/95/75902pb16.png"
       }
     ],
-    "prezzoAvgUsato": 0.7,
+    "prezzoAvgUsato": 1.13,
     "prezzoVendita": 1.39,
-    "variante": "(Not Applicable)",
+    "variante": "Flat Silver",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "95",
     "prezziDettaglio": {
-      "soldNew": 1.17,
-      "soldUsed": 0.7,
-      "currentNew": 1.46,
-      "currentUsed": 0.85,
-      "listinoUsato": 0.7
+      "listinoUsato": 1.13
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1796412488186,
+    "updated": 1796412502541,
     "created": 1796412488186
   },
   {
