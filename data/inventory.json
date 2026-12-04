@@ -1,5 +1,53 @@
 [
   {
+    "id": "qjzeqyp",
+    "codice": "71427c01",
+    "codiceBrickLink": "71427c01",
+    "nome": "Electric, Motor 9V Mini-Motor, Heavier Weight",
+    "categoria": "Electric, Motor",
+    "categoriaMacro": "Electric, Motor",
+    "tipo": "Parte Sfusa",
+    "tipoCode": "P",
+    "foto": "https://img.bricklink.com/ItemImage/PN/9/71427c01.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "(Not Applicable)",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/0/71427c01.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/9/71427c01.png"
+      },
+      {
+        "colorId": "86",
+        "colorName": "Light Bluish Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/86/71427c01.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/86/71427c01.png"
+      },
+      {
+        "colorId": "9",
+        "colorName": "Light Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/9/71427c01.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/9/71427c01.png"
+      }
+    ],
+    "prezzoAvgUsato": 6.66,
+    "prezzoVendita": 5.99,
+    "variante": "(Not Applicable)",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 9.15,
+      "soldUsed": 6.66,
+      "currentNew": 22.95,
+      "currentUsed": 8.68,
+      "listinoUsato": 6.66
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1796401772272,
+    "created": 1796401772272
+  },
+  {
     "id": "v46pz0d",
     "codice": "58123c01",
     "codiceBrickLink": "58123c01",
