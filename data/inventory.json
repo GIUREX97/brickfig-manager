@@ -1204,33 +1204,19 @@
     "nome": "Detective, Series 5 (Minifigure Only without Stand and Accessories)",
     "categoria": "Collectible Minifigures > Series 5 Minifigures",
     "categoriaMacro": "Collezionabili",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/col075.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/col075.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/col075.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 2.83,
-    "prezzoVendita": 2.69,
+    "prezzoVendita": 2.49,
     "variante": "Col075 ? col075",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 4.78,
-      "soldUsed": 2.83,
-      "currentNew": 8.65,
-      "currentUsed": 3.49,
-      "listinoUsato": 2.83
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608548129,
+    "updated": 1796371373446,
     "created": 1789333679978
   },
   {
