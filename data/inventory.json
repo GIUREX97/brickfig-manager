@@ -1248,33 +1248,19 @@
     "nome": "Bunny Suit Guy, Series 7 (Minifigure Only without Stand and Accessories)",
     "categoria": "Collectible Minifigures > Series 7 Minifigures",
     "categoriaMacro": "Collezionabili",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/col099.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/col099.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/col099.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 7.42,
-    "prezzoVendita": 7.99,
+    "prezzoVendita": 7.49,
     "variante": "Col099 ? col099",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 15.64,
-      "soldUsed": 7.42,
-      "currentNew": 25.91,
-      "currentUsed": 11.04,
-      "listinoUsato": 7.42
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608549962,
+    "updated": 1796371411397,
     "created": 1789333689518
   },
   {
