@@ -1160,33 +1160,19 @@
     "nome": "Baseball Player, Series 3 (Minifigure Only without Stand and Accessories)",
     "categoria": "Collectible Minifigures > Series 3 Minifigures",
     "categoriaMacro": "Collezionabili",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/col047.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/col047.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/col047.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 3.89,
-    "prezzoVendita": 3.69,
+    "prezzoVendita": 3.49,
     "variante": "Col047 ? col047",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 10.4,
-      "soldUsed": 3.89,
-      "currentNew": 13.45,
-      "currentUsed": 4.62,
-      "listinoUsato": 3.89
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608545391,
+    "updated": 1796371321742,
     "created": 1789333598528
   },
   {
