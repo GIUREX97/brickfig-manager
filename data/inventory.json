@@ -1066,33 +1066,19 @@
     "nome": "Judge, Series 9 (Complete Set with Stand and Accessories) : Set",
     "categoria": "Collectible Minifigures > Series 9 Minifigures > 2013",
     "categoriaMacro": "Collezionabili",
-    "tipo": "Set",
     "tipoCode": "S",
     "foto": "https://img.bricklink.com/ItemImage/SN/0/col09-10.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/ST/0/col09-10.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/SN/0/col09-10.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 10.31,
-    "prezzoVendita": 9.89,
+    "prezzoVendita": 9.99,
     "variante": "Col09-10 ? col09-10",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 15.34,
-      "soldUsed": 10.31,
-      "currentNew": 22.4,
-      "currentUsed": 12.24,
-      "listinoUsato": 10.31
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608537989,
+    "updated": 1796371170391,
     "created": 1789333561294
   },
   {
