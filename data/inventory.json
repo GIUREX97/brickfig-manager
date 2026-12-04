@@ -68,9 +68,9 @@
     ],
     "prezzoAvgUsato": 20.6,
     "prezzoVendita": 24.99,
-    "variante": "(Not Applicable)",
+    "variante": "Red",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "5",
     "prezziDettaglio": {
       "soldNew": 29.03,
       "soldUsed": 20.6,
@@ -80,7 +80,7 @@
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1796412362664,
+    "updated": 1796412371340,
     "created": 1796412362664
   },
   {
