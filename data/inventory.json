@@ -1328,33 +1328,19 @@
     "nome": "Alien Beetlezoid, Series 26 (Minifigure Only without Stand and Accessories)",
     "categoria": "Collectible Minifigures > Series 26 Minifigures",
     "categoriaMacro": "Collezionabili",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/col446.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/col446.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/col446.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 3.45,
-    "prezzoVendita": 3.29,
+    "prezzoVendita": 2.99,
     "variante": "Col446 ? col446",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 4.42,
-      "soldUsed": 3.45,
-      "currentNew": 5.17,
-      "currentUsed": 3.86,
-      "listinoUsato": 3.45
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608554556,
+    "updated": 1796371478908,
     "created": 1789333753601
   },
   {
