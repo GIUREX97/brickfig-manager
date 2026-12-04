@@ -1,5 +1,53 @@
 [
   {
+    "id": "h10ekcg",
+    "codice": "2586pb006",
+    "codiceBrickLink": "2586pb006",
+    "nome": "Minifigure, Shield Oval with Gold and Black Border and Lion Head on White and Blue Background Pattern",
+    "categoria": "Minifigure, Shield",
+    "categoriaMacro": "Minifigure, Shield",
+    "tipo": "Parte Sfusa",
+    "tipoCode": "P",
+    "foto": "https://img.bricklink.com/ItemImage/PN/86/2586pb006.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "(Not Applicable)",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/0/2586pb006.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/86/2586pb006.png"
+      },
+      {
+        "colorId": "86",
+        "colorName": "Light Bluish Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/86/2586pb006.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/86/2586pb006.png"
+      },
+      {
+        "colorId": "1",
+        "colorName": "White",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/1/2586pb006.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/1/2586pb006.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.81,
+    "prezzoVendita": 2.59,
+    "variante": "(Not Applicable)",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 6.7,
+      "soldUsed": 2.81,
+      "currentNew": 9.07,
+      "currentUsed": 3.81,
+      "listinoUsato": 2.81
+    },
+    "qta": 3,
+    "stato": "Disponibile",
+    "updated": 1796407006885,
+    "created": 1796407006885
+  },
+  {
     "id": "d40h02d",
     "codice": "2586pb001",
     "codiceBrickLink": "2586pb001",
