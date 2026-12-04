@@ -1,5 +1,47 @@
 [
   {
+    "id": "wzdeo23",
+    "codice": "2586pw1",
+    "codiceBrickLink": "2586pw1",
+    "nome": "Minifigure, Shield Oval with Black and White Feathers and Buffalo Helmet Pattern",
+    "categoria": "Minifigure, Shield",
+    "categoriaMacro": "Minifigure, Shield",
+    "tipo": "Parte Sfusa",
+    "tipoCode": "P",
+    "foto": "https://img.bricklink.com/ItemImage/PN/2/2586pw1.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "(Not Applicable)",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/0/2586pw1.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/2/2586pw1.png"
+      },
+      {
+        "colorId": "2",
+        "colorName": "Tan",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/2/2586pw1.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/2/2586pw1.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.21,
+    "prezzoVendita": 1.19,
+    "variante": "(Not Applicable)",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 1.98,
+      "soldUsed": 1.21,
+      "currentNew": 4.11,
+      "currentUsed": 1.59,
+      "listinoUsato": 1.21
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1796407020827,
+    "created": 1796407020827
+  },
+  {
     "id": "t82rwer",
     "codice": "2586pb009",
     "codiceBrickLink": "2586pb009",
