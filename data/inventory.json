@@ -1,5 +1,65 @@
 [
   {
+    "id": "jzegvt1",
+    "codice": "3846pb028",
+    "codiceBrickLink": "3846pb028",
+    "nome": "Minifigure, Shield Triangular Short with Dark Green Dragon on Bright Light Yellow and Bright Light Orange Quarters Background Pattern",
+    "categoria": "Minifigure, Shield",
+    "categoriaMacro": "Minifigure, Shield",
+    "tipo": "Parte Sfusa",
+    "tipoCode": "P",
+    "foto": "https://img.bricklink.com/ItemImage/PN/86/3846pb028.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "(Not Applicable)",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/0/3846pb028.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/86/3846pb028.png"
+      },
+      {
+        "colorId": "80",
+        "colorName": "Dark Green",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/80/3846pb028.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/80/3846pb028.png"
+      },
+      {
+        "colorId": "86",
+        "colorName": "Light Bluish Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/86/3846pb028.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/86/3846pb028.png"
+      },
+      {
+        "colorId": "9",
+        "colorName": "Light Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/9/3846pb028.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/9/3846pb028.png"
+      },
+      {
+        "colorId": "99",
+        "colorName": "Very Light Bluish Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/99/3846pb028.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/99/3846pb028.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.58,
+    "prezzoVendita": 1.59,
+    "variante": "(Not Applicable)",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 2.26,
+      "soldUsed": 1.58,
+      "currentNew": 3.75,
+      "currentUsed": 1.93,
+      "listinoUsato": 1.58
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1796412265666,
+    "created": 1796412265666
+  },
+  {
     "id": "8li1yi5",
     "codice": "3846pb024",
     "codiceBrickLink": "3846pb024",
@@ -8,7 +68,7 @@
     "categoriaMacro": "Minifigure, Shield",
     "tipo": "Parte Sfusa",
     "tipoCode": "P",
-    "foto": "https://img.bricklink.com/ItemImage/PN/9/3846pb024.png",
+    "foto": "https://img.bricklink.com/ItemImage/PN/86/3846pb024.png",
     "fotoExtra": [],
     "fotoVarianti": [
       {
@@ -32,9 +92,9 @@
     ],
     "prezzoAvgUsato": 1.34,
     "prezzoVendita": 1.29,
-    "variante": "Light Gray",
+    "variante": "Light Bluish Gray",
     "note": "",
-    "coloreId": "9",
+    "coloreId": "86",
     "prezziDettaglio": {
       "soldNew": 2.47,
       "soldUsed": 1.34,
@@ -44,7 +104,7 @@
     },
     "qta": 4,
     "stato": "Disponibile",
-    "updated": 1796412248936,
+    "updated": 1796412253245,
     "created": 1796412248936
   },
   {
