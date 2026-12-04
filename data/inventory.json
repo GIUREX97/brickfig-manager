@@ -1,5 +1,47 @@
 [
   {
+    "id": "hwl4ii3",
+    "codice": "bb0959c01",
+    "codiceBrickLink": "bb0959c01",
+    "nome": "Electric, Motor Powered Up, L",
+    "categoria": "Electric, Motor",
+    "categoriaMacro": "Electric, Motor",
+    "tipo": "Parte Sfusa",
+    "tipoCode": "P",
+    "foto": "https://img.bricklink.com/ItemImage/PN/85/bb0959c01.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "(Not Applicable)",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/0/bb0959c01.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/85/bb0959c01.png"
+      },
+      {
+        "colorId": "85",
+        "colorName": "Dark Bluish Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/85/bb0959c01.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/85/bb0959c01.png"
+      }
+    ],
+    "prezzoAvgUsato": 23.32,
+    "prezzoVendita": 22.99,
+    "variante": "(Not Applicable)",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 33.3,
+      "soldUsed": 23.32,
+      "currentNew": 55.75,
+      "currentUsed": 27.46,
+      "listinoUsato": 23.32
+    },
+    "qta": 2,
+    "stato": "Disponibile",
+    "updated": 1796401811833,
+    "created": 1796401811833
+  },
+  {
     "id": "5s8zvlp",
     "codice": "87574c01",
     "codiceBrickLink": "87574c01",
