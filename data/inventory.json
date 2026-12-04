@@ -26,9 +26,9 @@
     ],
     "prezzoAvgUsato": 2.42,
     "prezzoVendita": 2.39,
-    "variante": "(Not Applicable)",
+    "variante": "Light Gray",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "9",
     "prezziDettaglio": {
       "soldNew": 5.06,
       "soldUsed": 2.42,
@@ -38,7 +38,7 @@
     },
     "qta": 2,
     "stato": "Disponibile",
-    "updated": 1796412337397,
+    "updated": 1796412339401,
     "created": 1796412337397
   },
   {
