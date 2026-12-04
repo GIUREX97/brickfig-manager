@@ -26,9 +26,9 @@
     ],
     "prezzoAvgUsato": 23.71,
     "prezzoVendita": 23.49,
-    "variante": "(Not Applicable)",
+    "variante": "Blue",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "7",
     "prezziDettaglio": {
       "soldNew": 7.59,
       "soldUsed": 23.71,
@@ -38,7 +38,7 @@
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1796412368041,
+    "updated": 1796412373900,
     "created": 1796412368041
   },
   {
