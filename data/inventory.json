@@ -7121,20 +7121,14 @@
     "fotoExtra": [],
     "fotoVarianti": [],
     "prezzoAvgUsato": 10.87,
-    "prezzoVendita": 10.89,
+    "prezzoVendita": 9.99,
     "variante": "Col01-16 ? col01-16",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 16.94,
-      "soldUsed": 10.87,
-      "currentNew": 22.33,
-      "currentUsed": 12.5,
-      "listinoUsato": 10.87
-    },
+    "prezziDettaglio": null,
     "qta": 2,
     "stato": "Disponibile",
-    "updated": 1795608761669,
+    "updated": 1796371106158,
     "created": 1789338074528
   },
   {
