@@ -798,42 +798,6 @@
     "created": 1789304378022
   },
   {
-    "id": "hpo0fpn",
-    "codice": "cas037",
-    "codiceBrickLink": "cas037",
-    "nome": "Knights' Kingdom - Knight 1",
-    "categoria": "Castle > Knights' Kingdom",
-    "categoriaMacro": "Castle",
-    "tipo": "Minifigure",
-    "tipoCode": "M",
-    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas037.png",
-    "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cas037.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/cas037.png"
-      }
-    ],
-    "prezzoAvgUsato": 4.54,
-    "prezzoVendita": 4.59,
-    "variante": "Cas037 ? cas037",
-    "note": "",
-    "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 10.85,
-      "soldUsed": 4.54,
-      "currentNew": 17.58,
-      "currentUsed": 5.65,
-      "listinoUsato": 4.54
-    },
-    "qta": 1,
-    "stato": "Venduto",
-    "updated": 1796304293714,
-    "created": 1789304461224
-  },
-  {
     "id": "bpmxljt",
     "codice": "cas101a",
     "codiceBrickLink": "cas101a",
@@ -920,86 +884,6 @@
     "stato": "Disponibile",
     "updated": 1796284635528,
     "created": 1789304519911
-  },
-  {
-    "id": "apd5en3",
-    "codice": "cas151a",
-    "codiceBrickLink": "cas151a",
-    "nome": "Scale Mail - Red with Blue Arms, Blue Legs with Black Hips, Dark Gray Chin-Guard, Quiver",
-    "categoria": "Castle > Black Knights",
-    "categoriaMacro": "Castle",
-    "tipoCode": "M",
-    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas151a.png",
-    "fotoExtra": [],
-    "fotoVarianti": [],
-    "prezzoAvgUsato": 5.12,
-    "prezzoVendita": 4.49,
-    "variante": "Cas151a ? cas151a",
-    "note": "",
-    "coloreId": "0",
-    "prezziDettaglio": null,
-    "qta": 1,
-    "stato": "Venduto",
-    "updated": 1796304317506,
-    "created": 1789304524613
-  },
-  {
-    "id": "o83n0bk",
-    "codice": "cas158",
-    "codiceBrickLink": "cas158",
-    "nome": "Scale Mail - Red with Blue Arms, Light Gray Legs with Black Hips, Dark Gray Chin-Guard",
-    "categoria": "Castle > Royal Knights",
-    "categoriaMacro": "Castle",
-    "tipo": "Minifigure",
-    "tipoCode": "M",
-    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas158.png",
-    "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cas158.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/cas158.png"
-      }
-    ],
-    "prezzoAvgUsato": 4.84,
-    "prezzoVendita": 4.39,
-    "variante": "Cas158 ? cas158",
-    "note": "",
-    "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": null,
-      "soldUsed": 4.84,
-      "currentNew": 49.77,
-      "currentUsed": 6.01,
-      "listinoUsato": 4.84
-    },
-    "qta": 1,
-    "stato": "Venduto",
-    "updated": 1796304321049,
-    "created": 1789304529719
-  },
-  {
-    "id": "wiulphw",
-    "codice": "cas340",
-    "codiceBrickLink": "cas340",
-    "nome": "Fantasy Era - Crown Knight Plain with Breastplate, Grille Helmet, Vertical Cheek Lines",
-    "categoria": "Castle > Castle (2007 Relaunch) {Fantasy Era}",
-    "categoriaMacro": "Castle",
-    "tipoCode": "M",
-    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas340.png",
-    "fotoExtra": [],
-    "fotoVarianti": [],
-    "prezzoAvgUsato": 8.29,
-    "prezzoVendita": 7.49,
-    "variante": "Cas340 ? cas340",
-    "note": "",
-    "coloreId": "0",
-    "prezziDettaglio": null,
-    "qta": 1,
-    "stato": "Venduto",
-    "updated": 1796304325962,
-    "created": 1789304536059
   },
   {
     "id": "6vkp9u4",
