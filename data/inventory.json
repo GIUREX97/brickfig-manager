@@ -152,7 +152,7 @@
     "categoriaMacro": "Minifigure, Shield",
     "tipo": "Parte Sfusa",
     "tipoCode": "P",
-    "foto": "https://img.bricklink.com/ItemImage/PN/86/3846pb028.png",
+    "foto": "https://img.bricklink.com/ItemImage/PN/9/3846pb028.png",
     "fotoExtra": [],
     "fotoVarianti": [
       {
@@ -186,21 +186,21 @@
         "image": "https://img.bricklink.com/ItemImage/PN/99/3846pb028.png"
       }
     ],
-    "prezzoAvgUsato": 1.58,
+    "prezzoAvgUsato": 3.32,
     "prezzoVendita": 1.59,
-    "variante": "(Not Applicable)",
+    "variante": "Light Gray",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "9",
     "prezziDettaglio": {
-      "soldNew": 2.26,
-      "soldUsed": 1.58,
-      "currentNew": 3.75,
-      "currentUsed": 1.93,
-      "listinoUsato": 1.58
+      "soldNew": null,
+      "soldUsed": null,
+      "currentNew": 3,
+      "currentUsed": 3.32,
+      "listinoUsato": 3.32
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1796412265666,
+    "updated": 1796412304731,
     "created": 1796412265666
   },
   {
