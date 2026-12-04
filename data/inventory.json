@@ -26,9 +26,9 @@
     ],
     "prezzoAvgUsato": 1.21,
     "prezzoVendita": 1.19,
-    "variante": "(Not Applicable)",
+    "variante": "Tan",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "2",
     "prezziDettaglio": {
       "soldNew": 1.98,
       "soldUsed": 1.21,
@@ -38,7 +38,7 @@
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1796407020827,
+    "updated": 1796407027727,
     "created": 1796407020827
   },
   {
