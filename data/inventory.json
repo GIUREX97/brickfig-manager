@@ -988,45 +988,19 @@
     "nome": "Minifigure, Shield Triangular Short with Gold Crown on Dark Blue and Medium Blue Quarters Background Pattern",
     "categoria": "Minifigure, Shield",
     "categoriaMacro": "Minifigure, Shield",
-    "tipo": "Parte Sfusa",
     "tipoCode": "P",
     "foto": "https://img.bricklink.com/ItemImage/PN/86/3846pb024.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "(Not Applicable)",
-        "thumb": "https://img.bricklink.com/ItemImage/PT/0/3846pb024.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/PN/86/3846pb024.png"
-      },
-      {
-        "colorId": "86",
-        "colorName": "Light Bluish Gray",
-        "thumb": "https://img.bricklink.com/ItemImage/PT/86/3846pb024.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/PN/86/3846pb024.png"
-      },
-      {
-        "colorId": "9",
-        "colorName": "Light Gray",
-        "thumb": "https://img.bricklink.com/ItemImage/PT/9/3846pb024.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/PN/9/3846pb024.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 1.34,
     "prezzoVendita": 1.29,
     "variante": "Light Bluish Gray",
     "note": "",
     "coloreId": "86",
-    "prezziDettaglio": {
-      "soldNew": 2.47,
-      "soldUsed": 1.34,
-      "currentNew": 3.94,
-      "currentUsed": 1.68,
-      "listinoUsato": 1.34
-    },
-    "qta": 4,
+    "prezziDettaglio": null,
+    "qta": 3,
     "stato": "Disponibile",
-    "updated": 1796412253245,
+    "updated": 1796553738314,
     "created": 1796412248936
   },
   {
