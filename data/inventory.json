@@ -1,5 +1,41 @@
 [
   {
+    "id": "9u612oa",
+    "codice": "75902pb17",
+    "codiceBrickLink": "75902pb17",
+    "nome": "Minifigure, Shield Circular / Round Convex Face with Black and Gold Ninjago Lion Head Pattern",
+    "categoria": "Minifigure, Shield",
+    "categoriaMacro": "Minifigure, Shield",
+    "tipo": "Parte Sfusa",
+    "tipoCode": "P",
+    "foto": "https://img.bricklink.com/ItemImage/PN/115/75902pb17.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "115",
+        "colorName": "Pearl Gold",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/115/75902pb17.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/115/75902pb17.png"
+      }
+    ],
+    "prezzoAvgUsato": 0.86,
+    "prezzoVendita": 1.69,
+    "variante": "75902pb17 ? 75902pb17",
+    "note": "",
+    "coloreId": "115",
+    "prezziDettaglio": {
+      "soldNew": 1.77,
+      "soldUsed": 0.86,
+      "currentNew": 2.89,
+      "currentUsed": 1.03,
+      "listinoUsato": 0.86
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1796554212360,
+    "created": 1796554212360
+  },
+  {
     "id": "3vx4a9l",
     "codice": "2552px1",
     "codiceBrickLink": "2552px1",
