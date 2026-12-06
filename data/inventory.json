@@ -478,21 +478,21 @@
         "image": "https://img.bricklink.com/ItemImage/PN/77/18836pb02.png"
       }
     ],
-    "prezzoAvgUsato": 4.91,
+    "prezzoAvgUsato": 4.89,
     "prezzoVendita": 4.89,
-    "variante": "(Not Applicable)",
+    "variante": "Pearl Dark Gray",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "77",
     "prezziDettaglio": {
       "soldNew": 8.83,
-      "soldUsed": 4.91,
-      "currentNew": 14.08,
-      "currentUsed": 6.55,
-      "listinoUsato": 4.91
+      "soldUsed": 4.89,
+      "currentNew": 14.06,
+      "currentUsed": 6.57,
+      "listinoUsato": 4.89
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1796412381726,
+    "updated": 1796553776338,
     "created": 1796412381726
   },
   {
