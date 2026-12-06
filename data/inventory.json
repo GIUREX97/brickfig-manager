@@ -859,8 +859,8 @@
       "listinoUsato": 1.26
     },
     "qta": 3,
-    "stato": "Disponibile",
-    "updated": 1796412312505,
+    "stato": "Venduto",
+    "updated": 1796571348812,
     "created": 1796412288976
   },
   {
@@ -2876,28 +2876,6 @@
     "stato": "Disponibile",
     "updated": 1796371570336,
     "created": 1789333762220
-  },
-  {
-    "id": "2tcmj5u",
-    "codice": "sim007",
-    "codiceBrickLink": "sim007",
-    "nome": "Homer Simpson, The Simpsons, Series 1 (Minifigure Only without Stand and Accessories)",
-    "categoria": "Collectible Minifigures > The Simpsons > The Simpsons Series 1",
-    "categoriaMacro": "Collezionabili",
-    "tipoCode": "M",
-    "foto": "https://img.bricklink.com/ItemImage/MN/0/sim007.png",
-    "fotoExtra": [],
-    "fotoVarianti": [],
-    "prezzoAvgUsato": 7.53,
-    "prezzoVendita": 6.99,
-    "variante": "Sim007 ? sim007",
-    "note": "",
-    "coloreId": "0",
-    "prezziDettaglio": null,
-    "qta": 1,
-    "stato": "Disponibile",
-    "updated": 1796371592675,
-    "created": 1789333773240
   },
   {
     "id": "hsm54hv",
