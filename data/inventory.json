@@ -6,27 +6,19 @@
     "nome": "Projectile Launcher, Cannon Base 2 x 4 with Pearl Dark Gray (Metallic Dark Grey) Cannon Shooting (2527 / x110c01)",
     "categoria": "Projectile Launcher",
     "categoriaMacro": "Projectile Launcher",
-    "tipo": "Parte Sfusa",
     "tipoCode": "P",
     "foto": "https://img.bricklink.com/ItemImage/PN/5/2527c04.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "5",
-        "colorName": "Red",
-        "thumb": "https://img.bricklink.com/ItemImage/PT/5/2527c04.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/PN/5/2527c04.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 0,
-    "prezzoVendita": 1.49,
+    "prezzoVendita": 2.49,
     "variante": "2527c04 ? 2527c04",
     "note": "",
     "coloreId": "5",
     "prezziDettaglio": null,
     "qta": 5,
     "stato": "Disponibile",
-    "updated": 1796554331354,
+    "updated": 1796554360659,
     "created": 1796554331354
   },
   {
