@@ -1,5 +1,41 @@
 [
   {
+    "id": "9sv8j3e",
+    "codice": "col478",
+    "codiceBrickLink": "col478",
+    "nome": "Trash Monster, Series 29 (Minifigure Only without Stand and Accessories)",
+    "categoria": "Collectible Minifigures > Series 29 Minifigures",
+    "categoriaMacro": "Collezionabili",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/col478.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/col478.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/col478.png"
+      }
+    ],
+    "prezzoAvgUsato": 3.2,
+    "prezzoVendita": 3.19,
+    "variante": "col478 ? col478",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.42,
+      "soldUsed": 3.2,
+      "currentNew": 4.05,
+      "currentUsed": 3.41,
+      "listinoUsato": 3.2
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797201399712,
+    "created": 1797201399712
+  },
+  {
     "id": "r1x3w1e",
     "codice": "colspi-11",
     "codiceBrickLink": "colspi12",
