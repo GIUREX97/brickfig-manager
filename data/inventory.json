@@ -1,5 +1,41 @@
 [
   {
+    "id": "ezcc4c8",
+    "codice": "col140",
+    "codiceBrickLink": "col140",
+    "nome": "Mermaid, Series 9 (Minifigure Only without Stand and Accessories)",
+    "categoria": "Collectible Minifigures > Series 9 Minifigures",
+    "categoriaMacro": "Collezionabili",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/col140.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/col140.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/col140.png"
+      }
+    ],
+    "prezzoAvgUsato": 5.85,
+    "prezzoVendita": 5.79,
+    "variante": "Col140 ? col140",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 9.54,
+      "soldUsed": 5.85,
+      "currentNew": 17.85,
+      "currentUsed": 7.09,
+      "listinoUsato": 5.85
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797201407478,
+    "created": 1797201407478
+  },
+  {
     "id": "9sv8j3e",
     "codice": "col478",
     "codiceBrickLink": "col478",
