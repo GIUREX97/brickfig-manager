@@ -1,5 +1,41 @@
 [
   {
+    "id": "i8m38f2",
+    "codice": "col084a",
+    "codiceBrickLink": "col084a",
+    "nome": "Lady Liberty, Series 6 (Minifigure Only without Stand and Accessories) - Rubber Hair with Tiara",
+    "categoria": "Collectible Minifigures > Series 6 Minifigures",
+    "categoriaMacro": "Collezionabili",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/col084a.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/col084a.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/col084a.png"
+      }
+    ],
+    "prezzoAvgUsato": 6.45,
+    "prezzoVendita": 6.39,
+    "variante": "col084a ? col084a",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 10.96,
+      "soldUsed": 6.45,
+      "currentNew": 16.02,
+      "currentUsed": 7.78,
+      "listinoUsato": 6.45
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797201425521,
+    "created": 1797201425521
+  },
+  {
     "id": "ezcc4c8",
     "codice": "col140",
     "codiceBrickLink": "col140",
