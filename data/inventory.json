@@ -32,9 +32,9 @@
     ],
     "prezzoAvgUsato": 3.62,
     "prezzoVendita": 3.59,
-    "variante": "(Not Applicable)",
+    "variante": "Trans-Light Blue",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "15",
     "prezziDettaglio": {
       "soldNew": 5.45,
       "soldUsed": 3.62,
@@ -44,7 +44,7 @@
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1797165269172,
+    "updated": 1797165274414,
     "created": 1797165269172
   },
   {
