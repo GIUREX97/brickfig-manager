@@ -3434,33 +3434,19 @@
     "nome": "Daisy Duck, Disney, Series 1 (Minifigure Only without Stand and Accessories)",
     "categoria": "Collectible Minifigures > Disney > Disney Series 1",
     "categoriaMacro": "Collezionabili",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/dis009.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/dis009.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/dis009.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 4.88,
-    "prezzoVendita": 4.49,
+    "prezzoVendita": 4.89,
     "variante": "Dis009 ? dis009",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 7.24,
-      "soldUsed": 4.88,
-      "currentNew": 9.93,
-      "currentUsed": 5.81,
-      "listinoUsato": 4.88
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608560836,
+    "updated": 1797201686651,
     "created": 1789333983237
   },
   {
