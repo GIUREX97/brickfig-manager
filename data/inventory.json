@@ -1,5 +1,41 @@
 [
   {
+    "id": "m8c65ci",
+    "codice": "3215pb02",
+    "codiceBrickLink": "3215pb02",
+    "nome": "Dragon, Baby with 4 Feet and Open Wings with Bright Light Yellow Eyes and Reddish Brown Scales Pattern",
+    "categoria": "Animal, Air",
+    "categoriaMacro": "Animali",
+    "tipo": "Parte Sfusa",
+    "tipoCode": "P",
+    "foto": "https://img.bricklink.com/ItemImage/PN/110/3215pb02.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "110",
+        "colorName": "Bright Light Orange",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/110/3215pb02.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/110/3215pb02.png"
+      }
+    ],
+    "prezzoAvgUsato": 3.49,
+    "prezzoVendita": 3.49,
+    "variante": "3215pb02 ? 3215pb02",
+    "note": "",
+    "coloreId": "110",
+    "prezziDettaglio": {
+      "soldNew": 4.46,
+      "soldUsed": 3.49,
+      "currentNew": 5.22,
+      "currentUsed": 3.95,
+      "listinoUsato": 3.49
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797164041252,
+    "created": 1797164041252
+  },
+  {
     "id": "96l5s7x",
     "codice": "2527c04",
     "codiceBrickLink": "2527c04",
@@ -2465,8 +2501,8 @@
     "coloreId": "0",
     "prezziDettaglio": null,
     "qta": 1,
-    "stato": "Disponibile",
-    "updated": 1796284583288,
+    "stato": "Venduto",
+    "updated": 1796571375036,
     "created": 1789304473933
   },
   {
