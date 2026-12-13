@@ -1,5 +1,41 @@
 [
   {
+    "id": "wy90pzu",
+    "codice": "hp048",
+    "codiceBrickLink": "hp048",
+    "nome": "Peter Pettigrew",
+    "categoria": "Harry Potter > Prisoner of Azkaban",
+    "categoriaMacro": "Harry Potter",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hp048.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hp048.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hp048.png"
+      }
+    ],
+    "prezzoAvgUsato": 10.48,
+    "prezzoVendita": 10.89,
+    "variante": "Hp048 ? hp048",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": null,
+      "soldUsed": 10.48,
+      "currentNew": 26.18,
+      "currentUsed": 15.16,
+      "listinoUsato": 10.48
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797204831114,
+    "created": 1797204831114
+  },
+  {
     "id": "cj7od4r",
     "codice": "hp042",
     "codiceBrickLink": "hp042",
