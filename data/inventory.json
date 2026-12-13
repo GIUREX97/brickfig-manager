@@ -1,5 +1,41 @@
 [
   {
+    "id": "y4bg97w",
+    "codice": "drm112",
+    "codiceBrickLink": "drm112",
+    "nome": "Cooper - Robot with Red Hood and Trans-Orange Armor",
+    "categoria": "DREAMZzz",
+    "categoriaMacro": "DREAMZzz",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/drm112.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/drm112.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/drm112.png"
+      }
+    ],
+    "prezzoAvgUsato": 13.49,
+    "prezzoVendita": 13.49,
+    "variante": "Drm112 ? drm112",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 17.98,
+      "soldUsed": 13.49,
+      "currentNew": 21.69,
+      "currentUsed": 21.07,
+      "listinoUsato": 13.49
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797204399520,
+    "created": 1797204399520
+  },
+  {
     "id": "l4cl95y",
     "codice": "drm093",
     "codiceBrickLink": "drm093",
