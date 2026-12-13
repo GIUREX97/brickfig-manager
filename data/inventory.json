@@ -1,5 +1,41 @@
 [
   {
+    "id": "np9s4fv",
+    "codice": "drm041",
+    "codiceBrickLink": "drm041",
+    "nome": "Mateo - Dark Azure Robe",
+    "categoria": "DREAMZzz",
+    "categoriaMacro": "DREAMZzz",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/drm041.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/drm041.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/drm041.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.37,
+    "prezzoVendita": 1.29,
+    "variante": "Drm041 ? drm041",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 1.7,
+      "soldUsed": 1.37,
+      "currentNew": 2.94,
+      "currentUsed": 1.84,
+      "listinoUsato": 1.37
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797204374510,
+    "created": 1797204374510
+  },
+  {
     "id": "x1tiuqd",
     "codice": "dp234",
     "codiceBrickLink": "dp234",
