@@ -1,5 +1,41 @@
 [
   {
+    "id": "lpwgj8g",
+    "codice": "hp602",
+    "codiceBrickLink": "hp602",
+    "nome": "Dementor - Black with Black Cape, Head with Eye Holes",
+    "categoria": "Harry Potter > Prisoner of Azkaban",
+    "categoriaMacro": "Harry Potter",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hp602.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hp602.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hp602.png"
+      }
+    ],
+    "prezzoAvgUsato": 5.58,
+    "prezzoVendita": 5.59,
+    "variante": "Hp602 ? hp602",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 6.36,
+      "soldUsed": 5.58,
+      "currentNew": 7.25,
+      "currentUsed": 7.29,
+      "listinoUsato": 5.58
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797206741644,
+    "created": 1797206741644
+  },
+  {
     "id": "drbsit0",
     "codice": "hp536",
     "codiceBrickLink": "hp536",
