@@ -1,5 +1,41 @@
 [
   {
+    "id": "i58zf0q",
+    "codice": "hp398",
+    "codiceBrickLink": "hp398",
+    "nome": "Neville Longbottom - Gryffindor Robe Clasped, Black Legs",
+    "categoria": "Harry Potter",
+    "categoriaMacro": "Harry Potter",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hp398.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hp398.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hp398.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.09,
+    "prezzoVendita": 1.99,
+    "variante": "Hp398 ? hp398",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 2.76,
+      "soldUsed": 2.09,
+      "currentNew": 3.87,
+      "currentUsed": 2.56,
+      "listinoUsato": 2.09
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797206721141,
+    "created": 1797206721141
+  },
+  {
     "id": "k6nwn2a",
     "codice": "hp331",
     "codiceBrickLink": "hp331",
