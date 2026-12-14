@@ -1656,21 +1656,21 @@
         "image": "https://img.bricklink.com/ItemImage/PN/5/35636pb03.png"
       }
     ],
-    "prezzoAvgUsato": 5.48,
+    "prezzoAvgUsato": 5.55,
     "prezzoVendita": 5.49,
-    "variante": "(Not Applicable)",
+    "variante": "Red",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "5",
     "prezziDettaglio": {
-      "soldNew": 9.46,
-      "soldUsed": 5.48,
-      "currentNew": 14.82,
-      "currentUsed": 6.78,
-      "listinoUsato": 5.48
+      "soldNew": 8.98,
+      "soldUsed": 5.55,
+      "currentNew": 15.1,
+      "currentUsed": 6.74,
+      "listinoUsato": 5.55
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1796412442864,
+    "updated": 1797207071542,
     "created": 1796412442864
   },
   {
