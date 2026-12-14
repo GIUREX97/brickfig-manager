@@ -6595,8 +6595,8 @@
       "listinoUsato": 0.5
     },
     "qta": 2,
-    "stato": "Disponibile",
-    "updated": 1795608662802,
+    "stato": "Venduto",
+    "updated": 1797206931049,
     "created": 1789335847496,
     "lottoId": null,
     "soloLotto": false
@@ -6641,8 +6641,8 @@
       "listinoUsato": 0.49
     },
     "qta": 1,
-    "stato": "Disponibile",
-    "updated": 1795617040551,
+    "stato": "Venduto",
+    "updated": 1797206929848,
     "created": 1789335878589,
     "lottoId": null,
     "soloLotto": false
