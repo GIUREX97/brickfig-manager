@@ -3630,28 +3630,6 @@
     "created": 1789304378022
   },
   {
-    "id": "bpmxljt",
-    "codice": "cas101a",
-    "codiceBrickLink": "cas101a",
-    "nome": "Black Falcon - Black Legs, Black Neck-Protector, Shield Bottom Round (Vintage)",
-    "categoria": "Castle > Black Falcons",
-    "categoriaMacro": "Castle",
-    "tipoCode": "M",
-    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas101a.png",
-    "fotoExtra": [],
-    "fotoVarianti": [],
-    "prezzoAvgUsato": 5.06,
-    "prezzoVendita": 4.49,
-    "variante": "Cas101a ? cas101a",
-    "note": "",
-    "coloreId": "0",
-    "prezziDettaglio": null,
-    "qta": 1,
-    "stato": "Venduto",
-    "updated": 1796571375036,
-    "created": 1789304473933
-  },
-  {
     "id": "zj7i9w5",
     "codice": "cas103",
     "codiceBrickLink": "cas103",
@@ -4853,8 +4831,8 @@
       "listinoUsato": 36.51
     },
     "qta": 1,
-    "stato": "Disponibile",
-    "updated": 1795608591874,
+    "stato": "Venduto",
+    "updated": 1797206793838,
     "created": 1789334341915
   },
   {
