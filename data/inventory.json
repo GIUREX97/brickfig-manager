@@ -1,5 +1,41 @@
 [
   {
+    "id": "7bp9qm0",
+    "codice": "hs022",
+    "codiceBrickLink": "hs022",
+    "nome": "Chuck",
+    "categoria": "Hidden Side",
+    "categoriaMacro": "Hidden Side",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hs022.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hs022.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hs022.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.49,
+    "prezzoVendita": 2.49,
+    "variante": "Hs022 ? hs022",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.48,
+      "soldUsed": 2.49,
+      "currentNew": 4.64,
+      "currentUsed": 2.94,
+      "listinoUsato": 2.49
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797239704233,
+    "created": 1797239704233
+  },
+  {
     "id": "lgy6q0w",
     "codice": "hs011",
     "codiceBrickLink": "hs011",
