@@ -4464,33 +4464,19 @@
     "nome": "Draco Malfoy - Black Slytherin Robe and Short Legs, Grin / Surprised",
     "categoria": "Harry Potter > Chamber of Secrets",
     "categoriaMacro": "Harry Potter",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/hp622.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hp622.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/hp622.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 7.55,
-    "prezzoVendita": 7.59,
+    "prezzoVendita": 4.39,
     "variante": "Hp622 ? hp622",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 4.55,
-      "soldUsed": 7.55,
-      "currentNew": 5.58,
-      "currentUsed": 5.98,
-      "listinoUsato": 7.55
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608571833,
+    "updated": 1797206752754,
     "created": 1789334100328
   },
   {
