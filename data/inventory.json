@@ -4386,33 +4386,19 @@
     "nome": "Dalek",
     "categoria": "LEGO Ideas (CUUSOO) > Doctor Who",
     "categoriaMacro": "LEGO Ideas (CUUSOO)",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/idea024.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/idea024.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/idea024.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 9.89,
-    "prezzoVendita": 9.49,
+    "prezzoVendita": 10.29,
     "variante": "Idea024 ? idea024",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 17.19,
-      "soldUsed": 9.89,
-      "currentNew": 22.44,
-      "currentUsed": 14.04,
-      "listinoUsato": 9.89
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608572715,
+    "updated": 1797240539462,
     "created": 1789334201638
   },
   {
