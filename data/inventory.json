@@ -1,5 +1,41 @@
 [
   {
+    "id": "79m74zy",
+    "codice": "hs002",
+    "codiceBrickLink": "hs002",
+    "nome": "J.B. Watt - Large Smile / Annoyed",
+    "categoria": "Hidden Side",
+    "categoriaMacro": "Hidden Side",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hs002.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hs002.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hs002.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.31,
+    "prezzoVendita": 1,
+    "variante": "Hs002 ? hs002",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 1.84,
+      "soldUsed": 1.31,
+      "currentNew": 2.74,
+      "currentUsed": 1.71,
+      "listinoUsato": 1.31
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797239682888,
+    "created": 1797239682888
+  },
+  {
     "id": "lpwgj8g",
     "codice": "hp602",
     "codiceBrickLink": "hp602",
