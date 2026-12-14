@@ -1,5 +1,41 @@
 [
   {
+    "id": "drbsit0",
+    "codice": "hp536",
+    "codiceBrickLink": "hp536",
+    "nome": "Professor Filius Flitwick - Olive Green Suit, Dark Brown Short Legs",
+    "categoria": "Harry Potter > Sorcerer's Stone",
+    "categoriaMacro": "Harry Potter",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hp536.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hp536.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hp536.png"
+      }
+    ],
+    "prezzoAvgUsato": 3.48,
+    "prezzoVendita": 3.49,
+    "variante": "Hp536 ? hp536",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.03,
+      "soldUsed": 3.48,
+      "currentNew": 3.79,
+      "currentUsed": 3.64,
+      "listinoUsato": 3.48
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797206735166,
+    "created": 1797206735166
+  },
+  {
     "id": "o19ijwj",
     "codice": "hp470",
     "codiceBrickLink": "hp470",
