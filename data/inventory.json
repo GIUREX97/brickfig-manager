@@ -1,5 +1,41 @@
 [
   {
+    "id": "9fgmjnp",
+    "codice": "hp150",
+    "codiceBrickLink": "hp150",
+    "nome": "Harry Potter - Gryffindor Sweater, Black Short Legs",
+    "categoria": "Harry Potter",
+    "categoriaMacro": "Harry Potter",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hp150.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hp150.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hp150.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.05,
+    "prezzoVendita": 1,
+    "variante": "Hp150 ? hp150",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 1.73,
+      "soldUsed": 1.05,
+      "currentNew": 2.77,
+      "currentUsed": 1.51,
+      "listinoUsato": 1.05
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797206689156,
+    "created": 1797206689156
+  },
+  {
     "id": "mv163am",
     "codice": "hp139",
     "codiceBrickLink": "hp139",
