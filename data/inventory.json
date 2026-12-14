@@ -1,5 +1,41 @@
 [
   {
+    "id": "k6nwn2a",
+    "codice": "hp331",
+    "codiceBrickLink": "hp331",
+    "nome": "Hermione Granger - Gryffindor Robe Clasped, Sweater, Shirt and Tie, Black Medium Legs",
+    "categoria": "Harry Potter",
+    "categoriaMacro": "Harry Potter",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hp331.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hp331.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hp331.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.89,
+    "prezzoVendita": 1.49,
+    "variante": "Hp331 ? hp331",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 2.55,
+      "soldUsed": 1.89,
+      "currentNew": 3.58,
+      "currentUsed": 2.2,
+      "listinoUsato": 1.89
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797206714694,
+    "created": 1797206714694
+  },
+  {
     "id": "1s6603f",
     "codice": "hp284",
     "codiceBrickLink": "hp284",
