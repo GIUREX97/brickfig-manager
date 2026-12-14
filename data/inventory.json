@@ -1,5 +1,41 @@
 [
   {
+    "id": "mv163am",
+    "codice": "hp139",
+    "codiceBrickLink": "hp139",
+    "nome": "Hermione Granger - Gryffindor Sweater",
+    "categoria": "Harry Potter",
+    "categoriaMacro": "Harry Potter",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hp139.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hp139.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hp139.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.27,
+    "prezzoVendita": 1,
+    "variante": "Hp139 ? hp139",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 2.43,
+      "soldUsed": 1.27,
+      "currentNew": 3.51,
+      "currentUsed": 1.75,
+      "listinoUsato": 1.27
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797206685485,
+    "created": 1797206685485
+  },
+  {
     "id": "wy90pzu",
     "codice": "hp048",
     "codiceBrickLink": "hp048",
