@@ -1,5 +1,41 @@
 [
   {
+    "id": "zi0zqkv",
+    "codice": "hs033",
+    "codiceBrickLink": "hs033",
+    "nome": "Scrimper",
+    "categoria": "Hidden Side",
+    "categoriaMacro": "Hidden Side",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hs033.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hs033.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hs033.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.95,
+    "prezzoVendita": 1.79,
+    "variante": "Hs033 ? hs033",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.34,
+      "soldUsed": 1.95,
+      "currentNew": 3.65,
+      "currentUsed": 2.29,
+      "listinoUsato": 1.95
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1797239710433,
+    "created": 1797239710433
+  },
+  {
     "id": "7bp9qm0",
     "codice": "hs022",
     "codiceBrickLink": "hs022",
