@@ -3510,54 +3510,6 @@
     "created": 1795862101558
   },
   {
-    "id": "frovo3k",
-    "codice": "4493c01pb05",
-    "codiceBrickLink": "4493c01pb05",
-    "nome": "Horse with Black Eyes, Silver Pupils and Black Bridle Pattern",
-    "categoria": "Animal, Land",
-    "categoriaMacro": "Animali",
-    "tipo": "Parte Sfusa",
-    "tipoCode": "P",
-    "foto": "https://img.bricklink.com/ItemImage/PN/88/4493c01pb05.png",
-    "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "(Not Applicable)",
-        "thumb": "https://img.bricklink.com/ItemImage/PT/0/4493c01pb05.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/PN/88/4493c01pb05.png"
-      },
-      {
-        "colorId": "8",
-        "colorName": "Brown",
-        "thumb": "https://img.bricklink.com/ItemImage/PT/8/4493c01pb05.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/PN/8/4493c01pb05.png"
-      },
-      {
-        "colorId": "88",
-        "colorName": "Reddish Brown",
-        "thumb": "https://img.bricklink.com/ItemImage/PT/88/4493c01pb05.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/PN/88/4493c01pb05.png"
-      }
-    ],
-    "prezzoAvgUsato": 3.92,
-    "prezzoVendita": 3.89,
-    "variante": "Reddish Brown",
-    "note": "",
-    "coloreId": "88",
-    "prezziDettaglio": {
-      "soldNew": 8.92,
-      "soldUsed": 3.92,
-      "currentNew": 14.41,
-      "currentUsed": 5.21,
-      "listinoUsato": 3.92
-    },
-    "qta": 1,
-    "stato": "Venduto",
-    "updated": 1796412194452,
-    "created": 1795862093334
-  },
-  {
     "id": "yzzpq4x",
     "codice": "1935pb01",
     "codiceBrickLink": "1935pb01",
@@ -3698,28 +3650,6 @@
     "stato": "Venduto",
     "updated": 1796571375036,
     "created": 1789304473933
-  },
-  {
-    "id": "9nfrkyr",
-    "codice": "cas101a",
-    "codiceBrickLink": "cas101a",
-    "nome": "Black Falcon - Black Legs, Black Neck-Protector, Shield Bottom Round (Vintage)",
-    "categoria": "Castle > Black Falcons",
-    "categoriaMacro": "Castle",
-    "tipoCode": "M",
-    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas101a.png",
-    "fotoExtra": [],
-    "fotoVarianti": [],
-    "prezzoAvgUsato": 5.06,
-    "prezzoVendita": 4.49,
-    "variante": "Cas101a ? cas101a",
-    "note": "",
-    "coloreId": "0",
-    "prezziDettaglio": null,
-    "qta": 1,
-    "stato": "Venduto",
-    "updated": 1796571373304,
-    "created": 1789304481192
   },
   {
     "id": "zj7i9w5",
