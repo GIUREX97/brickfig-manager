@@ -7539,7 +7539,9 @@
     "tipo": "Parte Sfusa",
     "tipoCode": "P",
     "foto": "https://img.bricklink.com/ItemImage/PN/1/14pb11.png",
-    "fotoExtra": [],
+    "fotoExtra": [
+      "/data/photos/9a11e041485e00a8-14pb11.jpg"
+    ],
     "fotoVarianti": [
       {
         "colorId": "0",
