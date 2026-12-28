@@ -6274,33 +6274,19 @@
     "nome": "Kai (Jungle Robe) - Tournament of Elements, Scabbard",
     "categoria": "NINJAGO > Tournament of Elements",
     "categoriaMacro": "Ninjago",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0121.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0121.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0121.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 7.66,
     "prezzoVendita": 6.69,
     "variante": "Njo0121 ? njo0121",
     "note": "",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 14.36,
-      "soldUsed": 7.66,
-      "currentNew": 23.42,
-      "currentUsed": 11.03,
-      "listinoUsato": 7.66
-    },
-    "qta": 2,
+    "prezziDettaglio": null,
+    "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608618271,
+    "updated": 1798484133812,
     "created": 1789334933427
   },
   {
