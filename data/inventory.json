@@ -4573,16 +4573,10 @@
     "variante": "23946c01pb01 ? 23946c01pb01",
     "note": "",
     "coloreId": "85",
-    "prezziDettaglio": {
-      "soldNew": 6.92,
-      "soldUsed": 4.51,
-      "currentNew": 11.34,
-      "currentUsed": 5.78,
-      "listinoUsato": 4.51
-    },
-    "qta": 2,
+    "prezziDettaglio": null,
+    "qta": 1,
     "stato": "Disponibile",
-    "updated": 1795608515414,
+    "updated": 1798483941310,
     "created": 1789303456561
   },
   {
