@@ -1,5 +1,41 @@
 [
   {
+    "id": "wldfgh9",
+    "codice": "bdp049",
+    "codiceBrickLink": "bdp049",
+    "nome": "Skeleton - Pirate Bicorne with Large Skull, One Bent Arm",
+    "categoria": "BrickLink Designer Program",
+    "categoriaMacro": "BrickLink Designer Program",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/bdp049.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/bdp049.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/bdp049.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.8,
+    "prezzoVendita": 2.69,
+    "variante": "Bdp049 ? bdp049",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": null,
+      "soldUsed": 2.8,
+      "currentNew": 7.32,
+      "currentUsed": 2.55,
+      "listinoUsato": 2.8
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814230032,
+    "created": 1798814230032
+  },
+  {
     "id": "pk4bnkx",
     "codice": "atl023",
     "codiceBrickLink": "atl023",
