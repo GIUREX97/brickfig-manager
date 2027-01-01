@@ -1,5 +1,41 @@
 [
   {
+    "id": "3vfb5o3",
+    "codice": "mnn004",
+    "codiceBrickLink": "mnn004",
+    "nome": "Gru - Dark Blue Jacket",
+    "categoria": "Despicable Me & Minions > Minions The Rise Of Gru",
+    "categoriaMacro": "Despicable Me",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/mnn004.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/mnn004.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/mnn004.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.84,
+    "prezzoVendita": 2.69,
+    "variante": "Mnn004 ? mnn004",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.54,
+      "soldUsed": 2.84,
+      "currentNew": 5.19,
+      "currentUsed": 3.56,
+      "listinoUsato": 2.84
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814198213,
+    "created": 1798814198213
+  },
+  {
     "id": "tadxhgu",
     "codice": "min215",
     "codiceBrickLink": "min215",
