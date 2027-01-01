@@ -1,5 +1,41 @@
 [
   {
+    "id": "p2k8irh",
+    "codice": "hp042",
+    "codiceBrickLink": "hp042",
+    "nome": "Professor Remus Lupin - Dark Green Suit",
+    "categoria": "Harry Potter > Prisoner of Azkaban",
+    "categoriaMacro": "Harry Potter",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hp042.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hp042.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hp042.png"
+      }
+    ],
+    "prezzoAvgUsato": 12.24,
+    "prezzoVendita": 11.99,
+    "variante": "Hp042 ? hp042",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 17.57,
+      "soldUsed": 12.24,
+      "currentNew": 34.59,
+      "currentUsed": 17.04,
+      "listinoUsato": 12.24
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814037211,
+    "created": 1798814037211
+  },
+  {
     "id": "28pdcf9",
     "codice": "drm118",
     "codiceBrickLink": "drm118",
