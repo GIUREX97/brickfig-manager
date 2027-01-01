@@ -1,5 +1,41 @@
 [
   {
+    "id": "g8xf9oa",
+    "codice": "njo0237",
+    "codiceBrickLink": "njo0237",
+    "nome": "Zane Echo",
+    "categoria": "NINJAGO > Skybound",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0237.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0237.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0237.png"
+      }
+    ],
+    "prezzoAvgUsato": 17.28,
+    "prezzoVendita": 17.49,
+    "variante": "Njo0237 ? njo0237",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 27.85,
+      "soldUsed": 17.28,
+      "currentNew": 53.81,
+      "currentUsed": 22.8,
+      "listinoUsato": 17.28
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814462035,
+    "created": 1798814462035
+  },
+  {
     "id": "5fwin72",
     "codice": "njo0195",
     "codiceBrickLink": "njo0195",
