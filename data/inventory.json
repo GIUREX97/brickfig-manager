@@ -1,5 +1,41 @@
 [
   {
+    "id": "8wgt9jb",
+    "codice": "njo0891",
+    "codiceBrickLink": "njo0891",
+    "nome": "Zane - Dragons Rising, Tournament Armor",
+    "categoria": "NINJAGO > Dragons Rising > Dragons Rising Season 2",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0891.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0891.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0891.png"
+      }
+    ],
+    "prezzoAvgUsato": 3.69,
+    "prezzoVendita": 3.59,
+    "variante": "Njo0891 ? njo0891",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.2,
+      "soldUsed": 3.69,
+      "currentNew": 5.37,
+      "currentUsed": 4.08,
+      "listinoUsato": 3.69
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814630234,
+    "created": 1798814630234
+  },
+  {
     "id": "tyzofw4",
     "codice": "njo0861",
     "codiceBrickLink": "njo0861",
