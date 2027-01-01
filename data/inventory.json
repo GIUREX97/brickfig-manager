@@ -1,5 +1,41 @@
 [
   {
+    "id": "fdd63si",
+    "codice": "adv056",
+    "codiceBrickLink": "adv056",
+    "nome": "Ngan Pa (Yeti Hunter)",
+    "categoria": "Adventurers > Orient Expedition",
+    "categoriaMacro": "Adventurers",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/adv056.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/adv056.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/adv056.png"
+      }
+    ],
+    "prezzoAvgUsato": 6.15,
+    "prezzoVendita": 6.09,
+    "variante": "Adv056 ? adv056",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 13.13,
+      "soldUsed": 6.15,
+      "currentNew": 23.51,
+      "currentUsed": 7.6,
+      "listinoUsato": 6.15
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814217214,
+    "created": 1798814217214
+  },
+  {
     "id": "7fmgc3l",
     "codice": "adv025",
     "codiceBrickLink": "adv025",
