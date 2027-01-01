@@ -1,5 +1,41 @@
 [
   {
+    "id": "va977sw",
+    "codice": "tech039a",
+    "codiceBrickLink": "tech039a",
+    "nome": "Technic Figure White Legs, White Top with Red Stripes Pattern, Black Arms, White Helmet (Skier)",
+    "categoria": "Technic > Arctic Technic",
+    "categoriaMacro": "Technic",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/tech039a.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/tech039a.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/tech039a.png"
+      }
+    ],
+    "prezzoAvgUsato": 6.96,
+    "prezzoVendita": 6.89,
+    "variante": "Tech039a ? tech039a",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": null,
+      "soldUsed": 6.96,
+      "currentNew": null,
+      "currentUsed": 8.76,
+      "listinoUsato": 6.96
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814299351,
+    "created": 1798814299351
+  },
+  {
     "id": "avkr5bt",
     "codice": "tech028",
     "codiceBrickLink": "tech028",
