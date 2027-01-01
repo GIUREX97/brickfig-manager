@@ -1,5 +1,41 @@
 [
   {
+    "id": "9e8tghz",
+    "codice": "njo0466",
+    "codiceBrickLink": "njo0466",
+    "nome": "Muzzle",
+    "categoria": "NINJAGO > Hunted",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0466.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0466.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0466.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.58,
+    "prezzoVendita": 2.49,
+    "variante": "Njo0466 ? njo0466",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 5.3,
+      "soldUsed": 2.58,
+      "currentNew": 7.08,
+      "currentUsed": 3.49,
+      "listinoUsato": 2.58
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814522849,
+    "created": 1798814522849
+  },
+  {
     "id": "wfk7b2n",
     "codice": "njo0462",
     "codiceBrickLink": "njo0462",
