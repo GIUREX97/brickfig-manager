@@ -1,5 +1,41 @@
 [
   {
+    "id": "avkr5bt",
+    "codice": "tech028",
+    "codiceBrickLink": "tech028",
+    "nome": "Technic Figure Red Legs, Red Top with Black Pattern, Black Arms, Brown Hair",
+    "categoria": "Technic > Arctic Technic",
+    "categoriaMacro": "Technic",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/tech028.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/tech028.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/tech028.png"
+      }
+    ],
+    "prezzoAvgUsato": 8.76,
+    "prezzoVendita": 8.99,
+    "variante": "Tech028 ? tech028",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": null,
+      "soldUsed": 8.76,
+      "currentNew": 18,
+      "currentUsed": 10.34,
+      "listinoUsato": 8.76
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814292861,
+    "created": 1798814292861
+  },
+  {
     "id": "psatywg",
     "codice": "sr003",
     "codiceBrickLink": "sr003",
