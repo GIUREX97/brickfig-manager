@@ -26,19 +26,19 @@
     ],
     "prezzoAvgUsato": 10.35,
     "prezzoVendita": 10.39,
-    "variante": "(Not Applicable)",
+    "variante": "Medium Nougat",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "150",
     "prezziDettaglio": {
       "soldNew": 17.52,
       "soldUsed": 10.35,
       "currentNew": 25.22,
-      "currentUsed": 13.32,
+      "currentUsed": 13.34,
       "listinoUsato": 10.35
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1798813564414,
+    "updated": 1798813566501,
     "created": 1798813564414
   },
   {
