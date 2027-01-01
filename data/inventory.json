@@ -1,5 +1,41 @@
 [
   {
+    "id": "wfiwqpa",
+    "codice": "67443pb03",
+    "codiceBrickLink": "67443pb03",
+    "nome": "Dinosaur Ankylosaurus Baby with Molded Dark Orange Back and Printed Black Eyes Pattern",
+    "categoria": "Animal, Dinosaur",
+    "categoriaMacro": "Animali",
+    "tipo": "Parte Sfusa",
+    "tipoCode": "P",
+    "foto": "https://img.bricklink.com/ItemImage/PN/2/67443pb03.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "2",
+        "colorName": "Tan",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/2/67443pb03.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/2/67443pb03.png"
+      }
+    ],
+    "prezzoAvgUsato": 5.86,
+    "prezzoVendita": 5.89,
+    "variante": "67443pb03 ? 67443pb03",
+    "note": "",
+    "coloreId": "2",
+    "prezziDettaglio": {
+      "soldNew": 5.83,
+      "soldUsed": 5.86,
+      "currentNew": 8.61,
+      "currentUsed": 6.61,
+      "listinoUsato": 5.86
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798813687824,
+    "created": 1798813687824
+  },
+  {
     "id": "14oga12",
     "codice": "bb1151c03pb01",
     "codiceBrickLink": "bb1151c03pb01",
