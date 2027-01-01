@@ -1,5 +1,41 @@
 [
   {
+    "id": "fntpzpj",
+    "codice": "njo0685",
+    "codiceBrickLink": "njo0685",
+    "nome": "Rumble Keeper",
+    "categoria": "NINJAGO > The Island",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0685.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0685.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0685.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.89,
+    "prezzoVendita": 2.89,
+    "variante": "Njo0685 ? njo0685",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.01,
+      "soldUsed": 2.89,
+      "currentNew": 6.09,
+      "currentUsed": 3.69,
+      "listinoUsato": 2.89
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814561347,
+    "created": 1798814561347
+  },
+  {
     "id": "qnjptsg",
     "codice": "njo0644",
     "codiceBrickLink": "njo0644",
