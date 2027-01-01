@@ -1,5 +1,41 @@
 [
   {
+    "id": "kv2wbhr",
+    "codice": "njo0633",
+    "codiceBrickLink": "njo0633",
+    "nome": "Jay - Digi Jay",
+    "categoria": "NINJAGO > Prime Empire",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0633.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0633.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0633.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.33,
+    "prezzoVendita": 2.29,
+    "variante": "Njo0633 ? njo0633",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.12,
+      "soldUsed": 2.33,
+      "currentNew": 4.78,
+      "currentUsed": 2.82,
+      "listinoUsato": 2.33
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814547598,
+    "created": 1798814547598
+  },
+  {
     "id": "6gojgxq",
     "codice": "njo0598",
     "codiceBrickLink": "njo0598",
