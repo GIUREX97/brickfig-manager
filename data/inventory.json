@@ -1,5 +1,71 @@
 [
   {
+    "id": "ob0st2d",
+    "codice": "2547c01",
+    "codiceBrickLink": "2547c01",
+    "nome": "Shark with Pointed Nose and Debossed Eyes",
+    "categoria": "Animal, Water",
+    "categoriaMacro": "Animali",
+    "tipo": "Parte Sfusa",
+    "tipoCode": "P",
+    "foto": "https://img.bricklink.com/ItemImage/PN/10/2547c01.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "(Not Applicable)",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/0/2547c01.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/10/2547c01.png"
+      },
+      {
+        "colorId": "85",
+        "colorName": "Dark Bluish Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/85/2547c01.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/85/2547c01.png"
+      },
+      {
+        "colorId": "10",
+        "colorName": "Dark Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/10/2547c01.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/10/2547c01.png"
+      },
+      {
+        "colorId": "80",
+        "colorName": "Dark Green",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/80/2547c01.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/80/2547c01.png"
+      },
+      {
+        "colorId": "9",
+        "colorName": "Light Gray",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/9/2547c01.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/9/2547c01.png"
+      },
+      {
+        "colorId": "1",
+        "colorName": "White",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/1/2547c01.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/1/2547c01.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.16,
+    "prezzoVendita": 3.99,
+    "variante": "(Not Applicable)",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.35,
+      "soldUsed": 1.16,
+      "currentNew": 7.69,
+      "currentUsed": 1.57,
+      "listinoUsato": 1.16
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798813388760,
+    "created": 1798813388760
+  },
+  {
     "id": "038hxj4",
     "codice": "1935pb01",
     "codiceBrickLink": "1935pb01",
