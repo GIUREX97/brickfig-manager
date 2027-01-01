@@ -6,33 +6,19 @@
     "nome": "Roronoa Zoro - Tan Shirt, Hair, Open Mouth Scowl / Open Mouth Grin",
     "categoria": "One Piece",
     "categoriaMacro": "One Piece",
-    "tipo": "Minifigure",
     "tipoCode": "M",
     "foto": "https://img.bricklink.com/ItemImage/MN/0/op045.png",
     "fotoExtra": [],
-    "fotoVarianti": [
-      {
-        "colorId": "0",
-        "colorName": "Multi",
-        "thumb": "https://img.bricklink.com/ItemImage/MT/0/op045.t1.png",
-        "image": "https://img.bricklink.com/ItemImage/MN/0/op045.png"
-      }
-    ],
+    "fotoVarianti": [],
     "prezzoAvgUsato": 9.83,
     "prezzoVendita": 10.89,
     "variante": "Op045 ? op045",
-    "note": "",
+    "note": "COMPRESO DELLE 3 SPADE",
     "coloreId": "0",
-    "prezziDettaglio": {
-      "soldNew": 8.22,
-      "soldUsed": 9.83,
-      "currentNew": 9.86,
-      "currentUsed": 10.43,
-      "listinoUsato": 9.83
-    },
+    "prezziDettaglio": null,
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1798814334329,
+    "updated": 1798814348884,
     "created": 1798814334329
   },
   {
