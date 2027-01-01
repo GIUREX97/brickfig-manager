@@ -1,5 +1,41 @@
 [
   {
+    "id": "tkm6yis",
+    "codice": "col28-9",
+    "codiceBrickLink": "col28-9",
+    "nome": "Dolphin Costume Fan, Series 28 (Complete Set with Stand and Accessories) : Set",
+    "categoria": "Collectible Minifigures > Series 28 Minifigures > 2026",
+    "categoriaMacro": "Collezionabili",
+    "tipo": "Set",
+    "tipoCode": "S",
+    "foto": "https://img.bricklink.com/ItemImage/SN/0/col28-9.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/ST/0/col28-9.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/SN/0/col28-9.png"
+      }
+    ],
+    "prezzoAvgUsato": 3.23,
+    "prezzoVendita": 2.99,
+    "variante": "Col28-9 ? col28-9",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.7,
+      "soldUsed": 3.23,
+      "currentNew": 4.77,
+      "currentUsed": 3.82,
+      "listinoUsato": 3.23
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798813854561,
+    "created": 1798813854561
+  },
+  {
     "id": "b7i4807",
     "codice": "col28-9",
     "codiceBrickLink": "col28-9",
