@@ -66,21 +66,21 @@
         "image": "https://img.bricklink.com/ItemImage/PN/48/18904c02pb01.png"
       }
     ],
-    "prezzoAvgUsato": 1.88,
+    "prezzoAvgUsato": 1.89,
     "prezzoVendita": 1.79,
-    "variante": "(Not Applicable)",
+    "variante": "Dark Green",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "80",
     "prezziDettaglio": {
-      "soldNew": 7.46,
-      "soldUsed": 1.88,
-      "currentNew": 9.28,
-      "currentUsed": 2.35,
-      "listinoUsato": 1.88
+      "soldNew": 5.97,
+      "soldUsed": 1.89,
+      "currentNew": 10.25,
+      "currentUsed": 2.36,
+      "listinoUsato": 1.89
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1798813428982,
+    "updated": 1798813437349,
     "created": 1798813428982
   },
   {
