@@ -1,5 +1,41 @@
 [
   {
+    "id": "vb3cdt1",
+    "codice": "cty0989",
+    "codiceBrickLink": "cty0989",
+    "nome": "Statue - Pearl Gold with Metallic Gold Fire Helmet",
+    "categoria": "Town > City",
+    "categoriaMacro": "City",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/cty0989.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cty0989.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/cty0989.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.77,
+    "prezzoVendita": 2.69,
+    "variante": "Cty0989 ? cty0989",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.68,
+      "soldUsed": 2.77,
+      "currentNew": 7.45,
+      "currentUsed": 3.3,
+      "listinoUsato": 2.77
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814234026,
+    "created": 1798814234026
+  },
+  {
     "id": "wldfgh9",
     "codice": "bdp049",
     "codiceBrickLink": "bdp049",
