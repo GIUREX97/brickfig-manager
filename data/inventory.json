@@ -1,5 +1,41 @@
 [
   {
+    "id": "62xumzd",
+    "codice": "cas105",
+    "codiceBrickLink": "cas105",
+    "nome": "Crusader Axe - Black Legs with Red Hips, Dark Gray Neck-Protector",
+    "categoria": "Castle > Crusaders & Lion Knights",
+    "categoriaMacro": "Castle",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/cas105.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cas105.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/cas105.png"
+      }
+    ],
+    "prezzoAvgUsato": 4.67,
+    "prezzoVendita": 4.19,
+    "variante": "Cas105 ? cas105",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": null,
+      "soldUsed": 4.67,
+      "currentNew": 26,
+      "currentUsed": 5.56,
+      "listinoUsato": 4.67
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798813780288,
+    "created": 1798813780288
+  },
+  {
     "id": "l35fi5m",
     "codice": "cas103",
     "codiceBrickLink": "cas103",
