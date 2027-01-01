@@ -1,5 +1,41 @@
 [
   {
+    "id": "gwaheic",
+    "codice": "hs019",
+    "codiceBrickLink": "hs019",
+    "nome": "Parker L. Jackson - Black Top with Beanie (Smile / Grumpy)",
+    "categoria": "Hidden Side",
+    "categoriaMacro": "Hidden Side",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hs019.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hs019.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hs019.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.42,
+    "prezzoVendita": 1.19,
+    "variante": "Hs019 ? hs019",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 2.07,
+      "soldUsed": 1.42,
+      "currentNew": 3,
+      "currentUsed": 1.96,
+      "listinoUsato": 1.42
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814077081,
+    "created": 1798814077081
+  },
+  {
     "id": "5nhxzs4",
     "codice": "hp197",
     "codiceBrickLink": "hp197",
