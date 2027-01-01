@@ -1,5 +1,41 @@
 [
   {
+    "id": "oszrn27",
+    "codice": "njo0148",
+    "codiceBrickLink": "njo0148",
+    "nome": "Kai (Deepstone Armor) - Possession",
+    "categoria": "NINJAGO > Possession",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0148.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0148.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0148.png"
+      }
+    ],
+    "prezzoAvgUsato": 6.23,
+    "prezzoVendita": 5.99,
+    "variante": "Njo0148 ? njo0148",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 15.12,
+      "soldUsed": 6.23,
+      "currentNew": 34.8,
+      "currentUsed": 12.08,
+      "listinoUsato": 6.23
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814440362,
+    "created": 1798814440362
+  },
+  {
     "id": "4z877kc",
     "codice": "njo0138",
     "codiceBrickLink": "njo0138",
