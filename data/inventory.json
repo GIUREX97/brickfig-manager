@@ -1,5 +1,41 @@
 [
   {
+    "id": "u3ztk5w",
+    "codice": "njo0259",
+    "codiceBrickLink": "njo0259",
+    "nome": "Master Yang - Neck Bracket, Modified Tile",
+    "categoria": "NINJAGO > Day of the Departed",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0259.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0259.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0259.png"
+      }
+    ],
+    "prezzoAvgUsato": 12.92,
+    "prezzoVendita": 12.49,
+    "variante": "Njo0259 ? njo0259",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 16.37,
+      "soldUsed": 12.92,
+      "currentNew": 34.47,
+      "currentUsed": 15.38,
+      "listinoUsato": 12.92
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814476967,
+    "created": 1798814476967
+  },
+  {
     "id": "8rwf9ri",
     "codice": "njo0255",
     "codiceBrickLink": "njo0255",
