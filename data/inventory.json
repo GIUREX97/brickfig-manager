@@ -66,21 +66,21 @@
         "image": "https://img.bricklink.com/ItemImage/PN/11/98295c01pb03.png"
       }
     ],
-    "prezzoAvgUsato": 14.66,
+    "prezzoAvgUsato": 14.71,
     "prezzoVendita": 14.29,
-    "variante": "(Not Applicable)",
+    "variante": "Black",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "11",
     "prezziDettaglio": {
       "soldNew": 24.38,
-      "soldUsed": 14.66,
+      "soldUsed": 14.71,
       "currentNew": 38.88,
-      "currentUsed": 17.82,
-      "listinoUsato": 14.66
+      "currentUsed": 17.83,
+      "listinoUsato": 14.71
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1798813519433,
+    "updated": 1798813531633,
     "created": 1798813519433
   },
   {
