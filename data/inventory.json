@@ -1,5 +1,41 @@
 [
   {
+    "id": "eiol2an",
+    "codice": "col092",
+    "codiceBrickLink": "col092",
+    "nome": "Skater Girl, Series 6 (Minifigure Only without Stand and Accessories)",
+    "categoria": "Collectible Minifigures > Series 6 Minifigures",
+    "categoriaMacro": "Collezionabili",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/col092.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/col092.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/col092.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.06,
+    "prezzoVendita": 1.99,
+    "variante": "Col092 ? col092",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.36,
+      "soldUsed": 2.06,
+      "currentNew": 7.34,
+      "currentUsed": 2.56,
+      "listinoUsato": 2.06
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798813893108,
+    "created": 1798813893108
+  },
+  {
     "id": "vur7gdb",
     "codice": "col084a",
     "codiceBrickLink": "col084a",
