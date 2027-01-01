@@ -1,5 +1,41 @@
 [
   {
+    "id": "x06ots2",
+    "codice": "nex021",
+    "codiceBrickLink": "nex021",
+    "nome": "Aaron Fox - Trans-Bright Green Visor and Armor (Ultimate Aaron)",
+    "categoria": "NEXO KNIGHTS",
+    "categoriaMacro": "NEXO KNIGHTS",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/nex021.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/nex021.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/nex021.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.64,
+    "prezzoVendita": 2.19,
+    "variante": "Nex021 ? nex021",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 10.09,
+      "soldUsed": 2.64,
+      "currentNew": 12.97,
+      "currentUsed": 3.45,
+      "listinoUsato": 2.64
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814360783,
+    "created": 1798814360783
+  },
+  {
     "id": "hgzn9xr",
     "codice": "op045",
     "codiceBrickLink": "op045",
