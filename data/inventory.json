@@ -1,5 +1,41 @@
 [
   {
+    "id": "ywqu3gq",
+    "codice": "njo0748",
+    "codiceBrickLink": "njo0748",
+    "nome": "Jay - Core Spinjitzu",
+    "categoria": "NINJAGO > Core",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0748.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0748.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0748.png"
+      }
+    ],
+    "prezzoAvgUsato": 8.6,
+    "prezzoVendita": 8.69,
+    "variante": "Njo0748 ? njo0748",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 18.32,
+      "soldUsed": 8.6,
+      "currentNew": 35.53,
+      "currentUsed": 11.19,
+      "listinoUsato": 8.6
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814575159,
+    "created": 1798814575159
+  },
+  {
     "id": "76mjem5",
     "codice": "njo0717",
     "codiceBrickLink": "njo0717",
