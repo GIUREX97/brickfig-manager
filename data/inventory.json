@@ -1,5 +1,41 @@
 [
   {
+    "id": "vidx9v2",
+    "codice": "njo0135",
+    "codiceBrickLink": "njo0135",
+    "nome": "Skylor (Jungle Robe) - Tournament of Elements",
+    "categoria": "NINJAGO > Tournament of Elements",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0135.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0135.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0135.png"
+      }
+    ],
+    "prezzoAvgUsato": 13.84,
+    "prezzoVendita": 13.69,
+    "variante": "Njo0135 ? njo0135",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 24.95,
+      "soldUsed": 13.84,
+      "currentNew": 44.27,
+      "currentUsed": 17.24,
+      "listinoUsato": 13.84
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814427126,
+    "created": 1798814427126
+  },
+  {
     "id": "e75y3pu",
     "codice": "njo0132",
     "codiceBrickLink": "njo0132",
