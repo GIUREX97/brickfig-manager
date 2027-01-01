@@ -1,5 +1,41 @@
 [
   {
+    "id": "jxlr68y",
+    "codice": "njo0470",
+    "codiceBrickLink": "njo0470",
+    "nome": "Jet Jack",
+    "categoria": "NINJAGO > Hunted",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0470.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0470.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0470.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.13,
+    "prezzoVendita": 2.19,
+    "variante": "Njo0470 ? njo0470",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.25,
+      "soldUsed": 2.13,
+      "currentNew": 5,
+      "currentUsed": 2.81,
+      "listinoUsato": 2.13
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814527043,
+    "created": 1798814527043
+  },
+  {
     "id": "9e8tghz",
     "codice": "njo0466",
     "codiceBrickLink": "njo0466",
