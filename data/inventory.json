@@ -1,5 +1,41 @@
 [
   {
+    "id": "e5625zs",
+    "codice": "col016",
+    "codiceBrickLink": "col016",
+    "nome": "Cowboy, Series 1 (Minifigure Only without Stand and Accessories)",
+    "categoria": "Collectible Minifigures > Series 1 Minifigures",
+    "categoriaMacro": "Collezionabili",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/col016.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/col016.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/col016.png"
+      }
+    ],
+    "prezzoAvgUsato": 6.96,
+    "prezzoVendita": 6.39,
+    "variante": "Col016 ? col016",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 11,
+      "soldUsed": 6.96,
+      "currentNew": 20.75,
+      "currentUsed": 8.55,
+      "listinoUsato": 6.96
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798813823901,
+    "created": 1798813823901
+  },
+  {
     "id": "p0z09yr",
     "codice": "col09-10",
     "codiceBrickLink": "col09-10",
