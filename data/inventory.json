@@ -1,5 +1,41 @@
 [
   {
+    "id": "8rwf9ri",
+    "codice": "njo0255",
+    "codiceBrickLink": "njo0255",
+    "nome": "Ghost Student",
+    "categoria": "NINJAGO > Day of the Departed",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0255.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0255.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0255.png"
+      }
+    ],
+    "prezzoAvgUsato": 13.28,
+    "prezzoVendita": 11.79,
+    "variante": "Njo0255 ? njo0255",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 17.35,
+      "soldUsed": 13.28,
+      "currentNew": 26.83,
+      "currentUsed": 35.77,
+      "listinoUsato": 13.28
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814472096,
+    "created": 1798814472096
+  },
+  {
     "id": "02naumx",
     "codice": "njo0250",
     "codiceBrickLink": "njo0250",
