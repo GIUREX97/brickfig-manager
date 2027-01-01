@@ -1,5 +1,41 @@
 [
   {
+    "id": "parpe7q",
+    "codice": "cty1944",
+    "codiceBrickLink": "cty1944",
+    "nome": "Driver Junior - Black Body, Lime Helmet (Game Car Racer)",
+    "categoria": "Town > City > Rides > Race",
+    "categoriaMacro": "City",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/cty1944.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cty1944.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/cty1944.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.95,
+    "prezzoVendita": 1.79,
+    "variante": "Cty1944 ? cty1944",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.18,
+      "soldUsed": 1.95,
+      "currentNew": 3.8,
+      "currentUsed": 4.27,
+      "listinoUsato": 1.95
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814253487,
+    "created": 1798814253487
+  },
+  {
     "id": "aof3zjg",
     "codice": "cty1943",
     "codiceBrickLink": "cty1943",
