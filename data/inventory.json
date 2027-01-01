@@ -1,5 +1,41 @@
 [
   {
+    "id": "lro4byp",
+    "codice": "njo0153",
+    "codiceBrickLink": "njo0153",
+    "nome": "Kai (Deepstone Armor) - Possession, Shoulder Armor, Wrap",
+    "categoria": "NINJAGO > Possession",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0153.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0153.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0153.png"
+      }
+    ],
+    "prezzoAvgUsato": 12.21,
+    "prezzoVendita": 12.09,
+    "variante": "Njo0153 ? njo0153",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 16.8,
+      "soldUsed": 12.21,
+      "currentNew": 30.65,
+      "currentUsed": 15.56,
+      "listinoUsato": 12.21
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814452445,
+    "created": 1798814452445
+  },
+  {
     "id": "wshtvic",
     "codice": "njo0152",
     "codiceBrickLink": "njo0152",
