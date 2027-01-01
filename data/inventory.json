@@ -1,5 +1,41 @@
 [
   {
+    "id": "75luc2s",
+    "codice": "col017",
+    "codiceBrickLink": "col017",
+    "nome": "Mariachi / Maraca Man, Series 2 (Minifigure Only without Stand and Accessories)",
+    "categoria": "Collectible Minifigures > Series 2 Minifigures",
+    "categoriaMacro": "Collezionabili",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/col017.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/col017.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/col017.png"
+      }
+    ],
+    "prezzoAvgUsato": 6.61,
+    "prezzoVendita": 5.99,
+    "variante": "Col017 ? col017",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 10.29,
+      "soldUsed": 6.61,
+      "currentNew": 15.77,
+      "currentUsed": 8.39,
+      "listinoUsato": 6.61
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798813831765,
+    "created": 1798813831765
+  },
+  {
     "id": "e5625zs",
     "codice": "col016",
     "codiceBrickLink": "col016",
