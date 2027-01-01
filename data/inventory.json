@@ -1,5 +1,41 @@
 [
   {
+    "id": "tcndwkk",
+    "codice": "min194",
+    "codiceBrickLink": "min194",
+    "nome": "Illager (Vindicator) - Narrow Eyes",
+    "categoria": "Minecraft",
+    "categoriaMacro": "Minecraft",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/min194.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/min194.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/min194.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.85,
+    "prezzoVendita": 1.79,
+    "variante": "Min194 ? min194",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 2.24,
+      "soldUsed": 1.85,
+      "currentNew": 3.09,
+      "currentUsed": 2.28,
+      "listinoUsato": 1.85
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814149037,
+    "created": 1798814149037
+  },
+  {
     "id": "r0po6c6",
     "codice": "min171",
     "codiceBrickLink": "min171",
