@@ -1,5 +1,41 @@
 [
   {
+    "id": "76mjem5",
+    "codice": "njo0717",
+    "codiceBrickLink": "njo0717",
+    "nome": "Cobra Mechanic / Sneaky Snake - Harness Torso",
+    "categoria": "NINJAGO > Core",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0717.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0717.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0717.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.81,
+    "prezzoVendita": 1.69,
+    "variante": "Njo0717 ? njo0717",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 2.77,
+      "soldUsed": 1.81,
+      "currentNew": 3.84,
+      "currentUsed": 2.21,
+      "listinoUsato": 1.81
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814570347,
+    "created": 1798814570347
+  },
+  {
     "id": "jm145wg",
     "codice": "njo0700",
     "codiceBrickLink": "njo0700",
