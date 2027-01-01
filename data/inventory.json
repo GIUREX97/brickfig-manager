@@ -30,21 +30,21 @@
         "image": "https://img.bricklink.com/ItemImage/PN/223/58484c01pb01.png"
       }
     ],
-    "prezzoAvgUsato": 3.21,
+    "prezzoAvgUsato": 3.44,
     "prezzoVendita": 3.39,
-    "variante": "(Not Applicable)",
+    "variante": "Trans-Light Blue",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "15",
     "prezziDettaglio": {
-      "soldNew": 4.76,
-      "soldUsed": 3.21,
-      "currentNew": 6.58,
-      "currentUsed": 4.23,
-      "listinoUsato": 3.21
+      "soldNew": 5.38,
+      "soldUsed": 3.44,
+      "currentNew": 7.23,
+      "currentUsed": 4.61,
+      "listinoUsato": 3.44
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1798813459542,
+    "updated": 1798813465481,
     "created": 1798813459542
   },
   {
@@ -78,21 +78,21 @@
         "image": "https://img.bricklink.com/ItemImage/PN/223/58484c01pb01.png"
       }
     ],
-    "prezzoAvgUsato": 3.21,
+    "prezzoAvgUsato": 3.44,
     "prezzoVendita": 3.39,
-    "variante": "(Not Applicable)",
+    "variante": "Trans-Light Blue",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "15",
     "prezziDettaglio": {
-      "soldNew": 4.76,
-      "soldUsed": 3.21,
-      "currentNew": 6.58,
-      "currentUsed": 4.23,
-      "listinoUsato": 3.21
+      "soldNew": 5.38,
+      "soldUsed": 3.44,
+      "currentNew": 7.23,
+      "currentUsed": 4.61,
+      "listinoUsato": 3.44
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1798813454219,
+    "updated": 1798813465390,
     "created": 1798813454219
   },
   {
