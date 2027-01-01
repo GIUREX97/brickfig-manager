@@ -1,5 +1,41 @@
 [
   {
+    "id": "tadxhgu",
+    "codice": "min215",
+    "codiceBrickLink": "min215",
+    "nome": "Baby Zombie - A Minecraft Movie (Chicken Jockey)",
+    "categoria": "Minecraft > A Minecraft Movie",
+    "categoriaMacro": "Minecraft",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/min215.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/min215.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/min215.png"
+      }
+    ],
+    "prezzoAvgUsato": 6.45,
+    "prezzoVendita": 6.39,
+    "variante": "Min215 ? min215",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.83,
+      "soldUsed": 6.45,
+      "currentNew": 6.49,
+      "currentUsed": 6.88,
+      "listinoUsato": 6.45
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814184135,
+    "created": 1798814184135
+  },
+  {
     "id": "cqel7j2",
     "codice": "min281",
     "codiceBrickLink": "min281",
