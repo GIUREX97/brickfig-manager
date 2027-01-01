@@ -1,5 +1,41 @@
 [
   {
+    "id": "rt1rbsy",
+    "codice": "njo0115",
+    "codiceBrickLink": "njo0115",
+    "nome": "Sleven",
+    "categoria": "NINJAGO > Tournament of Elements",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0115.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0115.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0115.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.85,
+    "prezzoVendita": 1.79,
+    "variante": "Njo0115 ? njo0115",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.45,
+      "soldUsed": 1.85,
+      "currentNew": 6.72,
+      "currentUsed": 2.54,
+      "listinoUsato": 1.85
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814393579,
+    "created": 1798814393579
+  },
+  {
     "id": "thzlhfd",
     "codice": "njo0073",
     "codiceBrickLink": "njo0073",
