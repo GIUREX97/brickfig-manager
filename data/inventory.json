@@ -1,5 +1,41 @@
 [
   {
+    "id": "p4uencp",
+    "codice": "njo0123",
+    "codiceBrickLink": "njo0123",
+    "nome": "Lloyd (Tournament Robe) - Tournament of Elements",
+    "categoria": "NINJAGO > Tournament of Elements",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0123.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0123.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0123.png"
+      }
+    ],
+    "prezzoAvgUsato": 11.49,
+    "prezzoVendita": 11.39,
+    "variante": "Njo0123 ? njo0123",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 25.01,
+      "soldUsed": 11.49,
+      "currentNew": 44.24,
+      "currentUsed": 16.38,
+      "listinoUsato": 11.49
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814416647,
+    "created": 1798814416647
+  },
+  {
     "id": "gkhmulj",
     "codice": "njo0121",
     "codiceBrickLink": "njo0121",
