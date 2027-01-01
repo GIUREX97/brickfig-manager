@@ -1,5 +1,41 @@
 [
   {
+    "id": "qp8pu6b",
+    "codice": "njo0018",
+    "codiceBrickLink": "njo0018",
+    "nome": "Zane DX",
+    "categoria": "NINJAGO > The Golden Weapons",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0018.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0018.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0018.png"
+      }
+    ],
+    "prezzoAvgUsato": 24.14,
+    "prezzoVendita": 24.29,
+    "variante": "Njo0018 ? njo0018",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 75.42,
+      "soldUsed": 24.14,
+      "currentNew": 117.68,
+      "currentUsed": 34.21,
+      "listinoUsato": 24.14
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814378078,
+    "created": 1798814378078
+  },
+  {
     "id": "5tcwtzx",
     "codice": "njo0015",
     "codiceBrickLink": "njo0015",
