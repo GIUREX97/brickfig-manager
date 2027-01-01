@@ -1,5 +1,41 @@
 [
   {
+    "id": "vh8j6h9",
+    "codice": "pop008",
+    "codiceBrickLink": "pop008",
+    "nome": "Ostrich Jockey",
+    "categoria": "Prince of Persia",
+    "categoriaMacro": "Prince of Persia",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/pop008.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/pop008.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/pop008.png"
+      }
+    ],
+    "prezzoAvgUsato": 3.21,
+    "prezzoVendita": 3.19,
+    "variante": "Pop008 ? pop008",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.19,
+      "soldUsed": 3.21,
+      "currentNew": 7.12,
+      "currentUsed": 4.41,
+      "listinoUsato": 3.21
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814282222,
+    "created": 1798814282222
+  },
+  {
     "id": "kyfa4n2",
     "codice": "ow003",
     "codiceBrickLink": "ow003",
