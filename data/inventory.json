@@ -1,5 +1,41 @@
 [
   {
+    "id": "4z877kc",
+    "codice": "njo0138",
+    "codiceBrickLink": "njo0138",
+    "nome": "Chope",
+    "categoria": "NINJAGO > Tournament of Elements",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0138.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0138.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0138.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.39,
+    "prezzoVendita": 2.39,
+    "variante": "Njo0138 ? njo0138",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 6.24,
+      "soldUsed": 2.39,
+      "currentNew": 12.74,
+      "currentUsed": 3.18,
+      "listinoUsato": 2.39
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814432040,
+    "created": 1798814432040
+  },
+  {
     "id": "vidx9v2",
     "codice": "njo0135",
     "codiceBrickLink": "njo0135",
