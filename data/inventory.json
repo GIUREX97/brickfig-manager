@@ -1,5 +1,41 @@
 [
   {
+    "id": "o4px70j",
+    "codice": "njo0926",
+    "codiceBrickLink": "njo0926",
+    "nome": "Dragonian Scout - Shoulder Pads",
+    "categoria": "NINJAGO > Dragons Rising > Dragons Rising Season 3",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0926.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0926.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0926.png"
+      }
+    ],
+    "prezzoAvgUsato": 3.17,
+    "prezzoVendita": 2.49,
+    "variante": "Njo0926 ? njo0926",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.57,
+      "soldUsed": 3.17,
+      "currentNew": 4.42,
+      "currentUsed": 3.7,
+      "listinoUsato": 3.17
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814635302,
+    "created": 1798814635302
+  },
+  {
     "id": "8wgt9jb",
     "codice": "njo0891",
     "codiceBrickLink": "njo0891",
