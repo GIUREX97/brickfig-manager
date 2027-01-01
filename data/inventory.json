@@ -1,5 +1,41 @@
 [
   {
+    "id": "5fwin72",
+    "codice": "njo0195",
+    "codiceBrickLink": "njo0195",
+    "nome": "Nadakhan",
+    "categoria": "NINJAGO > Skybound",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0195.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0195.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0195.png"
+      }
+    ],
+    "prezzoAvgUsato": 24.51,
+    "prezzoVendita": 19.99,
+    "variante": "Njo0195 ? njo0195",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 40.01,
+      "soldUsed": 24.51,
+      "currentNew": 63.54,
+      "currentUsed": 33.02,
+      "listinoUsato": 24.51
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814457455,
+    "created": 1798814457455
+  },
+  {
     "id": "lro4byp",
     "codice": "njo0153",
     "codiceBrickLink": "njo0153",
