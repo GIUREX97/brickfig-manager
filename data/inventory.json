@@ -1,5 +1,41 @@
 [
   {
+    "id": "pk4bnkx",
+    "codice": "atl023",
+    "codiceBrickLink": "atl023",
+    "nome": "Atlantis Diver 7 - Brains - With Yellow Flippers and Trans-Yellow Visor",
+    "categoria": "Atlantis",
+    "categoriaMacro": "Atlantis",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/atl023.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/atl023.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/atl023.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.16,
+    "prezzoVendita": 2.09,
+    "variante": "Atl023 ? atl023",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.46,
+      "soldUsed": 2.16,
+      "currentNew": 6.84,
+      "currentUsed": 3.23,
+      "listinoUsato": 2.16
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814225833,
+    "created": 1798814225833
+  },
+  {
     "id": "fnrnuqd",
     "codice": "ani008",
     "codiceBrickLink": "ani008",
