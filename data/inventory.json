@@ -1,5 +1,41 @@
 [
   {
+    "id": "gjlaqek",
+    "codice": "njo0277",
+    "codiceBrickLink": "njo0277",
+    "nome": "Kai - The Hands of Time, Black Armor, Dual Sided Head",
+    "categoria": "NINJAGO > The Hands of Time",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0277.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0277.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0277.png"
+      }
+    ],
+    "prezzoAvgUsato": 11.98,
+    "prezzoVendita": 9.99,
+    "variante": "Njo0277 ? njo0277",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 15.71,
+      "soldUsed": 11.98,
+      "currentNew": 45.07,
+      "currentUsed": 18.95,
+      "listinoUsato": 11.98
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814484573,
+    "created": 1798814484573
+  },
+  {
     "id": "9yr389p",
     "codice": "njo0277",
     "codiceBrickLink": "njo0277",
