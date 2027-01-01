@@ -32,19 +32,19 @@
     ],
     "prezzoAvgUsato": 7.68,
     "prezzoVendita": 7.69,
-    "variante": "(Not Applicable)",
+    "variante": "Dark Tan",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "69",
     "prezziDettaglio": {
       "soldNew": 13,
       "soldUsed": 7.68,
-      "currentNew": 17.81,
+      "currentNew": 17.83,
       "currentUsed": 10.49,
       "listinoUsato": 7.68
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1798813639120,
+    "updated": 1798813641754,
     "created": 1798813639120
   },
   {
