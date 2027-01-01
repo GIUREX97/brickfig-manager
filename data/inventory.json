@@ -1,5 +1,41 @@
 [
   {
+    "id": "g3bivvd",
+    "codice": "njo0853",
+    "codiceBrickLink": "njo0853",
+    "nome": "Lloyd - Master Lloyd",
+    "categoria": "NINJAGO > Dragons Rising > Dragons Rising Season 2",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0853.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0853.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0853.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.05,
+    "prezzoVendita": 1.99,
+    "variante": "Njo0853 ? njo0853",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 2.43,
+      "soldUsed": 2.05,
+      "currentNew": 2.91,
+      "currentUsed": 2.45,
+      "listinoUsato": 2.05
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814614849,
+    "created": 1798814614849
+  },
+  {
     "id": "q21v550",
     "codice": "njo0852",
     "codiceBrickLink": "njo0852",
