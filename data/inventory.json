@@ -1,5 +1,41 @@
 [
   {
+    "id": "ozcbf53",
+    "codice": "iaj006",
+    "codiceBrickLink": "iaj006",
+    "nome": "German Soldier 3",
+    "categoria": "Indiana Jones > Raiders of the Lost Ark",
+    "categoriaMacro": "Indiana Jones",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/iaj006.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/iaj006.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/iaj006.png"
+      }
+    ],
+    "prezzoAvgUsato": 7.03,
+    "prezzoVendita": 6.99,
+    "variante": "Iaj006 ? iaj006",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 11.52,
+      "soldUsed": 7.03,
+      "currentNew": 25.9,
+      "currentUsed": 8.32,
+      "listinoUsato": 7.03
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814102941,
+    "created": 1798814102941
+  },
+  {
     "id": "n401w65",
     "codice": "hs033",
     "codiceBrickLink": "hs033",
