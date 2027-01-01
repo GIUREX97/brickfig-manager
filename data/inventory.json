@@ -1,5 +1,41 @@
 [
   {
+    "id": "28pdcf9",
+    "codice": "drm118",
+    "codiceBrickLink": "drm118",
+    "nome": "Dreamling Captain",
+    "categoria": "DREAMZzz",
+    "categoriaMacro": "DREAMZzz",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/drm118.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/drm118.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/drm118.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.88,
+    "prezzoVendita": 2.99,
+    "variante": "Drm118 ? drm118",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.17,
+      "soldUsed": null,
+      "currentNew": 4.68,
+      "currentUsed": 2.88,
+      "listinoUsato": 2.88
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814006263,
+    "created": 1798814006263
+  },
+  {
     "id": "uuoitdi",
     "codice": "drm112",
     "codiceBrickLink": "drm112",
