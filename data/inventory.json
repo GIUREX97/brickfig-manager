@@ -1,5 +1,41 @@
 [
   {
+    "id": "fnrnuqd",
+    "codice": "ani008",
+    "codiceBrickLink": "ani008",
+    "nome": "Julian - Dark Purple Hoodie, Pearl Gold Party Hat",
+    "categoria": "Animal Crossing",
+    "categoriaMacro": "Animali",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/ani008.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/ani008.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/ani008.png"
+      }
+    ],
+    "prezzoAvgUsato": 3.8,
+    "prezzoVendita": 3.49,
+    "variante": "Ani008 ? ani008",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.67,
+      "soldUsed": 3.8,
+      "currentNew": 6.24,
+      "currentUsed": 5.28,
+      "listinoUsato": 3.8
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814221715,
+    "created": 1798814221715
+  },
+  {
     "id": "fdd63si",
     "codice": "adv056",
     "codiceBrickLink": "adv056",
