@@ -1,5 +1,41 @@
 [
   {
+    "id": "k4clirh",
+    "codice": "min149",
+    "codiceBrickLink": "min149",
+    "nome": "Arbalest Knight",
+    "categoria": "Minecraft",
+    "categoriaMacro": "Minecraft",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/min149.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/min149.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/min149.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.32,
+    "prezzoVendita": 1.99,
+    "variante": "Min149 ? min149",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 2.81,
+      "soldUsed": 2.32,
+      "currentNew": 3.81,
+      "currentUsed": 3.04,
+      "listinoUsato": 2.32
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814136104,
+    "created": 1798814136104
+  },
+  {
     "id": "rurc73t",
     "codice": "min080",
     "codiceBrickLink": "min080",
