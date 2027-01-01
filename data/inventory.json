@@ -1,5 +1,41 @@
 [
   {
+    "id": "wkr8boi",
+    "codice": "jw140",
+    "codiceBrickLink": "jw140",
+    "nome": "LeClerc",
+    "categoria": "Jurassic World > Rebirth",
+    "categoriaMacro": "Jurassic World",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/jw140.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/jw140.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/jw140.png"
+      }
+    ],
+    "prezzoAvgUsato": 4.76,
+    "prezzoVendita": 4.69,
+    "variante": "Jw140 ? jw140",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.85,
+      "soldUsed": 4.76,
+      "currentNew": 5.42,
+      "currentUsed": 5.45,
+      "listinoUsato": 4.76
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814109724,
+    "created": 1798814109724
+  },
+  {
     "id": "ozcbf53",
     "codice": "iaj006",
     "codiceBrickLink": "iaj006",
