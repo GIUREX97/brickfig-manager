@@ -1,5 +1,53 @@
 [
   {
+    "id": "1a52hue",
+    "codice": "20690pb01c03",
+    "codiceBrickLink": "20690pb01c03",
+    "nome": "Dog, Great Dane Scooby-Doo Sitting with Tongue Licking Chops Pattern (20690pb01 / 20691pb04)",
+    "categoria": "Animal, Land",
+    "categoriaMacro": "Animali",
+    "tipo": "Parte Sfusa",
+    "tipoCode": "P",
+    "foto": "https://img.bricklink.com/ItemImage/PN/150/20690pb01c03.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "(Not Applicable)",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/0/20690pb01c03.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/150/20690pb01c03.png"
+      },
+      {
+        "colorId": "150",
+        "colorName": "Medium Nougat",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/150/20690pb01c03.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/150/20690pb01c03.png"
+      },
+      {
+        "colorId": "28",
+        "colorName": "Nougat",
+        "thumb": "https://img.bricklink.com/ItemImage/PT/28/20690pb01c03.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/PN/28/20690pb01c03.png"
+      }
+    ],
+    "prezzoAvgUsato": 7.85,
+    "prezzoVendita": 7.89,
+    "variante": "(Not Applicable)",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 12.05,
+      "soldUsed": 7.85,
+      "currentNew": 19.11,
+      "currentUsed": 10.11,
+      "listinoUsato": 7.85
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814204236,
+    "created": 1798814204236
+  },
+  {
     "id": "3vfb5o3",
     "codice": "mnn004",
     "codiceBrickLink": "mnn004",
