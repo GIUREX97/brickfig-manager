@@ -1,5 +1,41 @@
 [
   {
+    "id": "5tcwtzx",
+    "codice": "njo0015",
+    "codiceBrickLink": "njo0015",
+    "nome": "Cole DX",
+    "categoria": "NINJAGO > The Golden Weapons",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0015.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0015.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0015.png"
+      }
+    ],
+    "prezzoAvgUsato": 24.88,
+    "prezzoVendita": 24.99,
+    "variante": "Njo0015 ? njo0015",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 66.78,
+      "soldUsed": 24.88,
+      "currentNew": 125.65,
+      "currentUsed": 37.36,
+      "listinoUsato": 24.88
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814373195,
+    "created": 1798814373195
+  },
+  {
     "id": "qdgqq09",
     "codice": "njo0014",
     "codiceBrickLink": "njo0014",
