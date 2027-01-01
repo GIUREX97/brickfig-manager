@@ -1,5 +1,41 @@
 [
   {
+    "id": "rk9m34a",
+    "codice": "min195",
+    "codiceBrickLink": "min195",
+    "nome": "Illager (Pillager) - Narrow Eyes",
+    "categoria": "Minecraft",
+    "categoriaMacro": "Minecraft",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/min195.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/min195.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/min195.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.97,
+    "prezzoVendita": 1.79,
+    "variante": "Min195 ? min195",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 1.99,
+      "soldUsed": 1.97,
+      "currentNew": 2.92,
+      "currentUsed": 2.39,
+      "listinoUsato": 1.97
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814153727,
+    "created": 1798814153727
+  },
+  {
     "id": "tcndwkk",
     "codice": "min194",
     "codiceBrickLink": "min194",
