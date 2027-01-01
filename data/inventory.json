@@ -1,5 +1,41 @@
 [
   {
+    "id": "5nhxzs4",
+    "codice": "hp197",
+    "codiceBrickLink": "hp197",
+    "nome": "Lord Voldemort - White Head, Black Skirt, Smile with Teeth",
+    "categoria": "Harry Potter > Goblet of Fire",
+    "categoriaMacro": "Harry Potter",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/hp197.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/hp197.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/hp197.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.32,
+    "prezzoVendita": 2.29,
+    "variante": "Hp197 ? hp197",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.1,
+      "soldUsed": 2.32,
+      "currentNew": 6.12,
+      "currentUsed": 3.02,
+      "listinoUsato": 2.32
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814065938,
+    "created": 1798814065938
+  },
+  {
     "id": "bzg5qd2",
     "codice": "hp283",
     "codiceBrickLink": "hp283",
