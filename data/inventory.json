@@ -30,21 +30,21 @@
         "image": "https://img.bricklink.com/ItemImage/PN/28/20690pb01c03.png"
       }
     ],
-    "prezzoAvgUsato": 7.85,
+    "prezzoAvgUsato": 7.9,
     "prezzoVendita": 7.89,
-    "variante": "(Not Applicable)",
+    "variante": "Medium Nougat",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "150",
     "prezziDettaglio": {
       "soldNew": 12.05,
-      "soldUsed": 7.85,
+      "soldUsed": 7.9,
       "currentNew": 19.11,
-      "currentUsed": 10.11,
-      "listinoUsato": 7.85
+      "currentUsed": 10.2,
+      "listinoUsato": 7.9
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1798814204236,
+    "updated": 1798814208460,
     "created": 1798814204236
   },
   {
