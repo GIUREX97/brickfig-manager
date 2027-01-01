@@ -1,5 +1,41 @@
 [
   {
+    "id": "zh2lj9z",
+    "codice": "njo0533",
+    "codiceBrickLink": "njo0533",
+    "nome": "Lloyd FS (Spinjitzu Slam)",
+    "categoria": "NINJAGO > Secrets of the Forbidden Spinjitzu",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0533.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0533.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0533.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.34,
+    "prezzoVendita": 2.29,
+    "variante": "Njo0533 ? njo0533",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 5.28,
+      "soldUsed": 2.34,
+      "currentNew": 7.66,
+      "currentUsed": 2.96,
+      "listinoUsato": 2.34
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814531026,
+    "created": 1798814531026
+  },
+  {
     "id": "jxlr68y",
     "codice": "njo0470",
     "codiceBrickLink": "njo0470",
