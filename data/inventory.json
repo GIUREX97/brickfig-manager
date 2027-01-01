@@ -1,5 +1,41 @@
 [
   {
+    "id": "lm1aa7a",
+    "codice": "njo0790",
+    "codiceBrickLink": "njo0790",
+    "nome": "Lloyd (Golden Ninja) - Core",
+    "categoria": "NINJAGO > Core",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0790.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0790.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0790.png"
+      }
+    ],
+    "prezzoAvgUsato": 3.58,
+    "prezzoVendita": 3.29,
+    "variante": "Njo0790 ? njo0790",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.65,
+      "soldUsed": 3.58,
+      "currentNew": 5.48,
+      "currentUsed": 4.06,
+      "listinoUsato": 3.58
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814584465,
+    "created": 1798814584465
+  },
+  {
     "id": "y1m0d03",
     "codice": "njo0757",
     "codiceBrickLink": "njo0757",
