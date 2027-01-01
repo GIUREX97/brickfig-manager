@@ -1,5 +1,41 @@
 [
   {
+    "id": "wrj70oi",
+    "codice": "cty1941",
+    "codiceBrickLink": "cty1941",
+    "nome": "Driver Junior - Dark Blue Body, White Helmet (Police Officer)",
+    "categoria": "Town > City > Rides > Police",
+    "categoriaMacro": "City",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/cty1941.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cty1941.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/cty1941.png"
+      }
+    ],
+    "prezzoAvgUsato": 3.06,
+    "prezzoVendita": 1.99,
+    "variante": "Cty1941 ? cty1941",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.8,
+      "soldUsed": 3.06,
+      "currentNew": 4.08,
+      "currentUsed": 3.32,
+      "listinoUsato": 3.06
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814242416,
+    "created": 1798814242416
+  },
+  {
     "id": "fxvrqam",
     "codice": "cty0989",
     "codiceBrickLink": "cty0989",
