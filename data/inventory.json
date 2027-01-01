@@ -1,5 +1,41 @@
 [
   {
+    "id": "new5whk",
+    "codice": "njo0120",
+    "codiceBrickLink": "njo0120",
+    "nome": "Krait",
+    "categoria": "NINJAGO > Tournament of Elements",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0120.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0120.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0120.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.77,
+    "prezzoVendita": 1.69,
+    "variante": "NJO0120 ? njo0120",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.71,
+      "soldUsed": 1.77,
+      "currentNew": 7.13,
+      "currentUsed": 2.4,
+      "listinoUsato": 1.77
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814405456,
+    "created": 1798814405456
+  },
+  {
     "id": "rt1rbsy",
     "codice": "njo0115",
     "codiceBrickLink": "njo0115",
