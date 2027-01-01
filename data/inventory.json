@@ -1,5 +1,41 @@
 [
   {
+    "id": "qnjptsg",
+    "codice": "njo0644",
+    "codiceBrickLink": "njo0644",
+    "nome": "Ghost Ninja Karenn / Ghost Warrior / Soul Archer - Legacy",
+    "categoria": "NINJAGO > NINJAGO Legacy",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0644.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0644.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0644.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.1,
+    "prezzoVendita": 1.89,
+    "variante": "Njo0644 ? njo0644",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.17,
+      "soldUsed": 2.1,
+      "currentNew": 4.43,
+      "currentUsed": 2.64,
+      "listinoUsato": 2.1
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814556696,
+    "created": 1798814556696
+  },
+  {
     "id": "5zhpm8p",
     "codice": "njo0640",
     "codiceBrickLink": "njo0640",
