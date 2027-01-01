@@ -1,5 +1,41 @@
 [
   {
+    "id": "2txrefz",
+    "codice": "jw141",
+    "codiceBrickLink": "jw141",
+    "nome": "Atwater",
+    "categoria": "Jurassic World > Rebirth",
+    "categoriaMacro": "Jurassic World",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/jw141.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/jw141.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/jw141.png"
+      }
+    ],
+    "prezzoAvgUsato": 4.7,
+    "prezzoVendita": 4.69,
+    "variante": "Jw141 ? jw141",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.49,
+      "soldUsed": 4.7,
+      "currentNew": 5.66,
+      "currentUsed": 4.6,
+      "listinoUsato": 4.7
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814114124,
+    "created": 1798814114124
+  },
+  {
     "id": "wkr8boi",
     "codice": "jw140",
     "codiceBrickLink": "jw140",
