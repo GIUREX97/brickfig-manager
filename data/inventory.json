@@ -1,5 +1,41 @@
 [
   {
+    "id": "5zhpm8p",
+    "codice": "njo0640",
+    "codiceBrickLink": "njo0640",
+    "nome": "Lloyd - 10th Anniversary Golden Ninja",
+    "categoria": "NINJAGO > NINJAGO Legacy",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0640.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0640.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0640.png"
+      }
+    ],
+    "prezzoAvgUsato": 4.01,
+    "prezzoVendita": 3.89,
+    "variante": "Njo0640 ? njo0640",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 6.47,
+      "soldUsed": 4.01,
+      "currentNew": 9.02,
+      "currentUsed": 4.87,
+      "listinoUsato": 4.01
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814551927,
+    "created": 1798814551927
+  },
+  {
     "id": "kv2wbhr",
     "codice": "njo0633",
     "codiceBrickLink": "njo0633",
