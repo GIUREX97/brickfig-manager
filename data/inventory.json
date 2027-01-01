@@ -1,5 +1,41 @@
 [
   {
+    "id": "thzlhfd",
+    "codice": "njo0073",
+    "codiceBrickLink": "njo0073",
+    "nome": "Lloyd (Golden Ninja) - The Final Battle",
+    "categoria": "NINJAGO > The Final Battle",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0073.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0073.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0073.png"
+      }
+    ],
+    "prezzoAvgUsato": 17.49,
+    "prezzoVendita": 17.39,
+    "variante": "Njo0073 ? njo0073",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 28.18,
+      "soldUsed": 17.49,
+      "currentNew": 46,
+      "currentUsed": 26.98,
+      "listinoUsato": 17.49
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814388548,
+    "created": 1798814388548
+  },
+  {
     "id": "ix9xxog",
     "codice": "njo0027",
     "codiceBrickLink": "njo0027",
