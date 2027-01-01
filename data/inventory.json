@@ -1,5 +1,41 @@
 [
   {
+    "id": "sxl4yhz",
+    "codice": "njo0395",
+    "codiceBrickLink": "njo0395",
+    "nome": "Skip Vicious",
+    "categoria": "NINJAGO > Sons of Garmadon",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0395.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0395.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0395.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.12,
+    "prezzoVendita": 2.09,
+    "variante": "Njo0395 ? njo0395",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.58,
+      "soldUsed": 2.12,
+      "currentNew": 7.17,
+      "currentUsed": 3.03,
+      "listinoUsato": 2.12
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814494110,
+    "created": 1798814494110
+  },
+  {
     "id": "yqsd09q",
     "codice": "njo0359",
     "codiceBrickLink": "njo0359",
