@@ -8,7 +8,7 @@
     "categoriaMacro": "Animali",
     "tipo": "Parte Sfusa",
     "tipoCode": "P",
-    "foto": "https://img.bricklink.com/ItemImage/PN/150/64452pb01c01.png",
+    "foto": "https://img.bricklink.com/ItemImage/PN/88/64452pb01c01.png",
     "fotoExtra": [],
     "fotoVarianti": [
       {
@@ -30,21 +30,21 @@
         "image": "https://img.bricklink.com/ItemImage/PN/88/64452pb01c01.png"
       }
     ],
-    "prezzoAvgUsato": 15.67,
+    "prezzoAvgUsato": 17.27,
     "prezzoVendita": 16.99,
-    "variante": "(Not Applicable)",
+    "variante": "Reddish Brown",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "88",
     "prezziDettaglio": {
-      "soldNew": 12.85,
-      "soldUsed": 15.67,
-      "currentNew": 22.65,
-      "currentUsed": 24.26,
-      "listinoUsato": 15.67
+      "soldNew": 27.36,
+      "soldUsed": 17.27,
+      "currentNew": 32.27,
+      "currentUsed": 24.59,
+      "listinoUsato": 17.27
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1798813476244,
+    "updated": 1798813479606,
     "created": 1798813476244
   },
   {
