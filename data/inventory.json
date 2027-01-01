@@ -1,5 +1,41 @@
 [
   {
+    "id": "w9dpu48",
+    "codice": "njo0854",
+    "codiceBrickLink": "njo0854",
+    "nome": "Wolf Mask Guard",
+    "categoria": "NINJAGO > Dragons Rising > Dragons Rising Season 2",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0854.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0854.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0854.png"
+      }
+    ],
+    "prezzoAvgUsato": 1.89,
+    "prezzoVendita": 1.99,
+    "variante": "Njo0854 ? njo0854",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 2.34,
+      "soldUsed": 1.89,
+      "currentNew": 2.94,
+      "currentUsed": 2.4,
+      "listinoUsato": 1.89
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814620802,
+    "created": 1798814620802
+  },
+  {
     "id": "g3bivvd",
     "codice": "njo0853",
     "codiceBrickLink": "njo0853",
