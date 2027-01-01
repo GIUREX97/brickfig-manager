@@ -1,5 +1,41 @@
 [
   {
+    "id": "u5i3yui",
+    "codice": "njo0814",
+    "codiceBrickLink": "njo0814",
+    "nome": "Jay - Dragons Rising, Hood",
+    "categoria": "NINJAGO > Dragons Rising > Dragons Rising Season 1",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0814.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0814.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0814.png"
+      }
+    ],
+    "prezzoAvgUsato": 3.48,
+    "prezzoVendita": 3.29,
+    "variante": "Njo0814 ? njo0814",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 4.05,
+      "soldUsed": 3.48,
+      "currentNew": 5.07,
+      "currentUsed": 3.76,
+      "listinoUsato": 3.48
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814596107,
+    "created": 1798814596107
+  },
+  {
     "id": "eljk4dm",
     "codice": "njo0790",
     "codiceBrickLink": "njo0790",
