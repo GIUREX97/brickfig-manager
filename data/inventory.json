@@ -1,5 +1,41 @@
 [
   {
+    "id": "80kept1",
+    "codice": "njo0402",
+    "codiceBrickLink": "njo0402",
+    "nome": "Killow",
+    "categoria": "NINJAGO > Sons of Garmadon",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0402.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0402.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0402.png"
+      }
+    ],
+    "prezzoAvgUsato": 61.79,
+    "prezzoVendita": 54.99,
+    "variante": "Njo0402 ? njo0402",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 107.87,
+      "soldUsed": 61.79,
+      "currentNew": 207.71,
+      "currentUsed": 80.05,
+      "listinoUsato": 61.79
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814499795,
+    "created": 1798814499795
+  },
+  {
     "id": "sxl4yhz",
     "codice": "njo0395",
     "codiceBrickLink": "njo0395",
