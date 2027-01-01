@@ -26,9 +26,9 @@
     ],
     "prezzoAvgUsato": 2.06,
     "prezzoVendita": 1.99,
-    "variante": "(Not Applicable)",
+    "variante": "Black",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "11",
     "prezziDettaglio": {
       "soldNew": 2.71,
       "soldUsed": 2.06,
@@ -38,7 +38,7 @@
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1798813379826,
+    "updated": 1798813382374,
     "created": 1798813379826
   },
   {
