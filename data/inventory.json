@@ -44,19 +44,19 @@
     ],
     "prezzoAvgUsato": 2.01,
     "prezzoVendita": 1.99,
-    "variante": "(Not Applicable)",
+    "variante": "White",
     "note": "",
-    "coloreId": "0",
+    "coloreId": "1",
     "prezziDettaglio": {
       "soldNew": 7.74,
       "soldUsed": 2.01,
-      "currentNew": 14.11,
-      "currentUsed": 3.64,
+      "currentNew": 14.2,
+      "currentUsed": 3.61,
       "listinoUsato": 2.01
     },
     "qta": 1,
     "stato": "Disponibile",
-    "updated": 1798813619640,
+    "updated": 1798813623869,
     "created": 1798813619640
   },
   {
