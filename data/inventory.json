@@ -1,5 +1,41 @@
 [
   {
+    "id": "aof3zjg",
+    "codice": "cty1943",
+    "codiceBrickLink": "cty1943",
+    "nome": "Driver Junior - Reddish Orange Body, Red Helmet (Construction Worker)",
+    "categoria": "Town > City > Rides > Construction",
+    "categoriaMacro": "City",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/cty1943.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/cty1943.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/cty1943.png"
+      }
+    ],
+    "prezzoAvgUsato": 2.14,
+    "prezzoVendita": 1.99,
+    "variante": "Cty1943 ? cty1943",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 3.09,
+      "soldUsed": 2.14,
+      "currentNew": 3.74,
+      "currentUsed": 3.1,
+      "listinoUsato": 2.14
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814246301,
+    "created": 1798814246301
+  },
+  {
     "id": "wrj70oi",
     "codice": "cty1941",
     "codiceBrickLink": "cty1941",
