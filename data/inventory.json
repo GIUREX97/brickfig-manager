@@ -1,5 +1,41 @@
 [
   {
+    "id": "qdgqq09",
+    "codice": "njo0014",
+    "codiceBrickLink": "njo0014",
+    "nome": "Samukai (Skulkin)",
+    "categoria": "NINJAGO > The Golden Weapons",
+    "categoriaMacro": "Ninjago",
+    "tipo": "Minifigure",
+    "tipoCode": "M",
+    "foto": "https://img.bricklink.com/ItemImage/MN/0/njo0014.png",
+    "fotoExtra": [],
+    "fotoVarianti": [
+      {
+        "colorId": "0",
+        "colorName": "Multi",
+        "thumb": "https://img.bricklink.com/ItemImage/MT/0/njo0014.t1.png",
+        "image": "https://img.bricklink.com/ItemImage/MN/0/njo0014.png"
+      }
+    ],
+    "prezzoAvgUsato": 55.14,
+    "prezzoVendita": 49.99,
+    "variante": "Njo0014 ? njo0014",
+    "note": "",
+    "coloreId": "0",
+    "prezziDettaglio": {
+      "soldNew": 178.33,
+      "soldUsed": 55.14,
+      "currentNew": 209.37,
+      "currentUsed": 83.22,
+      "listinoUsato": 55.14
+    },
+    "qta": 1,
+    "stato": "Disponibile",
+    "updated": 1798814367995,
+    "created": 1798814367995
+  },
+  {
     "id": "x06ots2",
     "codice": "nex021",
     "codiceBrickLink": "nex021",
